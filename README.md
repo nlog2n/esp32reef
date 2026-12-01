@@ -1,6 +1,8 @@
 # esp32clock
 
-A clock for the **Espressif ESP32-P4-Function-EV-Board** (with the 7-inch 1024×600 HMI sub-board)
+English | [简体中文](README_CN.md)
+
+A clock for the **Espressif ESP32-P4-Function-EV-Board** (with the 7-inch 1024×600 HMI sub-board).
 
 - Four clock faces, swipe left/right to switch (choice is remembered): Flip
   (Gluqlo-style animated digits), Digital, Classic (analog) and Diver (analog,
@@ -14,33 +16,67 @@ A clock for the **Espressif ESP32-P4-Function-EV-Board** (with the 7-inch 1024×
 
 ## 1. Hardware
 
-硬件选型和方案
-
 | Item | Value |
 | --- | --- |
 | Board | ESP32-P4-Function-EV-Board V1.6 (chip rev v3.1) |
-| Screen | ESP32-P4-HMI-SubBoard, 7" 1024×600, EK79007 + GT911 touch |
+| Screen | ESP32-P4-HMI-SubBoard V1.2, 7" 1024×600, EK79007 + GT911 touch |
 | Wiring | FPC cable **plus two jumpers**: sub-board `RST_LCD` → J1 `GPIO27`, `PWM` → J1 `GPIO26`. Without them the screen stays black. |
-| UI 框架 | LVGL 9 |
-| Wi-Fi | 板载 ESP32-C6,经 ESP-Hosted(SDIO) |
-| 固件架构 | 普通单应用,`idf.py` 构建烧录 |
+| Power | Single USB-C cable, see [1.1](#11-single-cable-power) |
+| Wi-Fi | On-board ESP32-C6 via ESP-Hosted (SDIO) |
+| Firmware | Plain single app, built and flashed with `idf.py` |
+| UI framework | LVGL 9 |
 | ESP-IDF | v6.1.1 |
 
+### 1.1 Single-cable power
 
-## 2. 开发流程
+By default the board and the screen each use their own USB cable. The
+[user guide](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32p4/esp32-p4-function-ev-board/user_guide.html#hardware-setup)
+recommends a separate cable for the sub-board, but allows powering it from the
+main board's 5 V pins instead. This works here (verified on V1.6 + sub-board V1.2).
 
-### 2.1 选 BSP
+Four jumper wires from the sub-board **J6** header to the main board **J1** header:
 
-用 ESP Component Registry 查到官方 BSP:`espressif/esp32_p4_function_ev_board`(v5.2.3,
-要求 ESP-IDF ≥ 5.4)。它集成了:
+| Sub-board J6 | Main board J1 | Purpose |
+| --- | --- | --- |
+| `5V` | `5V` (pin 2 or 4, bottom two rows) | Power |
+| `GND` | any `GND` (e.g. pin 6, third row from the bottom) | Ground |
+| `RST_LCD` | `GPIO27` | Panel reset |
+| `PWM` | `GPIO26` | Backlight PWM |
 
-- 显示:`ek79007`(1024×600)、`ili9881c`(800×1280)、`lt8912b`(HDMI)
-- 触摸:GT911
-- 音频、SD 卡、USB、摄像头
+The other J6 pins (`UP/DN`, `SHLR`, `INT_TP`, `RST_TP`) stay unconnected. The
+FPC cable carries data only, not power.
 
-BSP 不含 Wi-Fi:P4 没有片上无线,Wi-Fi 6 来自外挂 ESP32-C6,需另外接入 `esp_hosted`。
+Steps: power off, remove the USB cable from the sub-board, wire as above, make
+sure 5 V/GND are not swapped or on 3V3, then connect one USB-C cable to the
+main board.
 
-### 2.2 验证硬件:先跑 BSP 官方示例
+Notes:
+- Use a good data-capable cable. Prefer a 5 V/2 A (or better) charger on any
+  of the board's USB-C ports; a computer USB port may not supply enough current
+  for the backlight.
+- If the backlight flickers, the board resets or touch misbehaves, the supply
+  is too weak: switch to a stronger charger or go back to two cables.
+- The guide gives no current figure for the screen, and does not say whether
+  the J1 5 V pins are input or output. Check the
+  [sub-board schematic](https://dl.espressif.com/dl/schematics/esp32-p4-function-ev-board-lcd-subboard-schematics.pdf)
+  if in doubt.
+
+
+## 2. Development notes
+
+### 2.1 Choosing a BSP
+
+The official BSP from the ESP Component Registry is
+`espressif/esp32_p4_function_ev_board` (v5.2.3, requires ESP-IDF ≥ 5.4). It includes:
+
+- Display: `ek79007` (1024×600), `ili9881c` (800×1280), `lt8912b` (HDMI)
+- Touch: GT911
+- Audio, SD card, USB, camera
+
+The BSP has no Wi-Fi: the P4 has no on-chip radio, Wi-Fi 6 comes from the
+external ESP32-C6 and needs `esp_hosted` separately.
+
+### 2.2 Verify the hardware: run the official BSP example first
 
 ```sh
 idf.py create-project-from-example "espressif/esp32_p4_function_ev_board:display"
@@ -48,41 +84,47 @@ idf.py set-target esp32p4
 idf.py build flash monitor
 ```
 
-这一步先确认工具链、BSP 与板子本身没问题,再动应用代码。
+This confirms the toolchain, BSP and board work before touching app code.
 
-### 2.3 屏幕连接
+### 2.3 Screen wiring
 
-ESP32-P4-HMI-SubBoard(LCD 转接板)上的 `RST_LCD` 和 `PWM` 信号引到排针, **必须用杜邦线接到主板**:
+`RST_LCD` and `PWM` on the ESP32-P4-HMI-SubBoard (LCD adapter) are brought out
+to pin headers and **must be jumpered to the main board**:
 
-- `RST_LCD` → 主板 J1 的 `GPIO27`(面板复位)
-- `PWM` → 主板 J1 的 `GPIO26`(背光 PWM)
+- `RST_LCD` → main board J1 `GPIO27` (panel reset)
+- `PWM` → main board J1 `GPIO26` (backlight PWM)
 
-不接线时面板得不到复位,背光 PWM 悬空,所以"初始化全部成功却不显示"。接线后红绿蓝白正常轮换。
+Without them the panel is never reset and the backlight PWM floats, so
+everything initializes successfully but nothing is displayed. After wiring,
+the red/green/blue/white test pattern cycles normally.
 
+### 2.4 Wi-Fi and SNTP
 
-### 2.4 移植 Wi-Fi 与 SNTP
+`net/wifi_service.c` uses the standard `esp_wifi` / `esp_netif` APIs (scan,
+connect, store up to 16 networks in NVS, auto-reconnect, SNTP):
 
-`net/wifi_service.c` 基于标准 `esp_wifi` / `esp_netif` API,
-(扫描、连接、保存最多 16 个网络到 NVS、断线重连、SNTP):
+- Add the dependency `espressif/esp_wifi_remote`, which pulls in `esp_hosted`.
+  Default SDIO pins match the Function EV Board (CLK18 CMD19 D0–D3 14–17, reset GPIO54).
+- Until time is synced, the clock page shows a status line at the bottom:
+  Connecting / Synchronizing / a hint to long-press for Settings.
 
-- 加入依赖 `espressif/esp_wifi_remote`,它会拉取 `esp_hosted`;
-  默认 SDIO 引脚与 Function EV Board 一致(CLK18 CMD19 D0–D3 14–17,复位 GPIO54)。
-- 校时前,时钟页底部显示状态:Connecting / Synchronizing / 引导长按进入设置。
+### 2.5 Settings UI
 
-### 2.5 设置界面
+Built with LVGL (`settings/settings_ui.c`):
 
-用 LVGL 实现(`settings/settings_ui.c`):
+- **Long-press** the clock to open Settings; the menu has Wi-Fi, Display and Time zone.
+- **Wi-Fi page:** scan list (signal strength, Saved / Connected / Open / Password
+  required), Refresh, tap a network to connect.
+- **Password page:** password-mode text box + on-screen keyboard, 8–63 characters
+  or 64 hex digits, cleared when leaving the page.
+- **Brightness:** 5%–100% slider, written to NVS on release or Back, kept across reboots.
 
-- **长按**时钟进入设置;菜单含 Wi-Fi 与 Brightness。
-- **Wi-Fi 页:** 扫描列表(信号强度、Saved / Connected / Open / Password required)、
-  Refresh、点击网络连接。
-- **密码页:** 密码模式输入框 + 屏幕键盘,8–63 位或 64 位十六进制,离开页面即清空。
-- **亮度页:** 5%–100% 滑块,松手或点 Back 时写入 NVS,重启后保持。
+### 2.6 Other tweaks
 
-### 2.6 其他调整
-
-- 固件超过默认 1 MB 分区,改为 16 MB 闪存 + `SINGLE_APP_LARGE` 分区表(应用分区 0x177000)。
-- 启用 LVGL 字体 Montserrat 20/24/28/32,默认 14 号字在 1024×600 上太小。
+- The firmware exceeds the default 1 MB partition, so it uses 16 MB flash with the
+  `SINGLE_APP_LARGE` partition table (app partition 0x177000).
+- LVGL fonts Montserrat 20/24/28/32 are enabled; the default size 14 is too
+  small at 1024×600.
 
 
 ## 3. Build and flash
@@ -90,27 +132,27 @@ ESP32-P4-HMI-SubBoard(LCD 转接板)上的 `RST_LCD` 和 `PWM` 信号引到排�
 Requires ESP-IDF v6.1.1 (v5.4+ should work).
 
 ```sh
-source ~/.espressif/tools/activate_idf_v6.1.1.sh   # 按你的安装路径
+source ~/.espressif/tools/activate_idf_v6.1.1.sh   # adjust to your install path
 idf.py set-target esp32p4
-idf.py menuconfig          # 可选: esp32 clock -> initial Wi-Fi SSID/password
+idf.py menuconfig          # optional: esp32 clock -> initial Wi-Fi SSID/password
 idf.py -p <PORT> flash monitor
 ```
 
-Use the board's **UART** USB-C port. Wi-Fi can also be chosen on the device
-(long-press → Wi-Fi). Do not commit `sdkconfig`: it may contain your Wi-Fi password.
+Wi-Fi can also be chosen on the device (long-press → Wi-Fi).
 
-- 使用板子标 **UART** 的 USB-C 口。macOS 上串口形如 `/dev/cu.usbmodemXXXX`。
-- 连不上时:按住 BOOT 再按 RESET,然后松开 BOOT。
-- `monitor` 占用串口时无法烧录,先按 `Ctrl+]` 退出。
-- 板子 ≤ V1.4(芯片版本 < v3.0)需在 `sdkconfig.defaults` 加
-  `CONFIG_ESP32P4_SELECTS_REV_LESS_V3=y`。
-- 本移植在 V1.6 板子上验证。
+- Use the board's **UART** USB-C port. On macOS the serial port looks like `/dev/cu.usbmodemXXXX`.
+- If it won't connect: hold BOOT, press RESET, then release BOOT.
+- `monitor` holds the serial port and blocks flashing; press `Ctrl+]` to exit first.
+- Boards ≤ V1.4 (chip revision < v3.0) need `CONFIG_ESP32P4_SELECTS_REV_LESS_V3=y`
+  in `sdkconfig.defaults`.
+- This port is verified on a V1.6 board.
 
 
-## 4. 已知限制与后续
+## 4. Known limitations and next steps
 
-- 没有自动旋转与休眠;时区固定为 UTC+8。
-- 固件约 1.3 MB,应用分区剩余约 10%,继续加功能前需放大分区。
-- 编译有 LVGL 弃用警告(`lv_list`、`lv_obj_add_flag` 等),不影响功能。
-- `sdkconfig` 可能包含 menuconfig 设置的 Wi-Fi 密码,已加入 `.gitignore`,**不要提交**。
-- 标注"适用于 Function EV Board V1.2/1.3"的 HMI 子板,在 V1.6 主板上实测可用。
+- Time zones are fixed offsets only (12 zones, no daylight saving).
+- The firmware is about 1.3 MB and the app partition has about 10% free; enlarge
+  the partition before adding features.
+- The build shows LVGL deprecation warnings (`lv_list`, `lv_obj_add_flag`, etc.); they don't affect function.
+- `sdkconfig` may contain the Wi-Fi password set in menuconfig; it is in `.gitignore`. Do not commit it.
+- Works with the HMI sub-board for Function EV Board V1.2/1.3, tested on a V1.6 main board.
