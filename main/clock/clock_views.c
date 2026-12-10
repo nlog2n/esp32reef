@@ -1,7 +1,7 @@
-/* Clock faces for the 1024x600 panel: Flip (Gluqlo), Digital, Classic and Diver.
+/* Clock views for the 1024x600 panel: Flip (Gluqlo), Digital, Classic and Diver.
  * Swipe left/right (handled by main) steps through them. All calls run in the
  * LVGL task with the display lock held. */
-#include "clock_faces.h"
+#include "clock_views.h"
 #include "app_config.h"
 #include <math.h>
 #include <stdio.h>
@@ -261,12 +261,12 @@ static void show_face(int face)
     if (face == CLOCK_FACE_FLIP) memset(&s_flip, 0, sizeof(s_flip)); /* no animation from stale digits */
 }
 
-bool clock_faces_create(lv_obj_t *screen)
+bool clock_views_create(lv_obj_t *screen)
 {
     s_flip_pixels = heap_caps_calloc(FLIP_W * FLIP_H, sizeof(uint16_t), MALLOC_CAP_SPIRAM | MALLOC_CAP_8BIT);
     s_digital_pixels = heap_caps_calloc(DIGITAL_W * DIGITAL_H, sizeof(uint16_t), MALLOC_CAP_SPIRAM | MALLOC_CAP_8BIT);
     if (!s_flip_pixels || !s_digital_pixels) {
-        ESP_LOGE("faces", "face buffer allocation failed");
+        ESP_LOGE("clock_views", "view buffer allocation failed");
         return false;
     }
     s_roots[CLOCK_FACE_FLIP] = make_fullscreen(screen);
@@ -297,7 +297,7 @@ bool clock_faces_create(lv_obj_t *screen)
     return true;
 }
 
-void clock_faces_update(const struct tm *t, uint64_t frame_ms)
+void clock_views_update(const struct tm *t, uint64_t frame_ms)
 {
     if (s_dots_until_ms && frame_ms > s_dots_until_ms) {
         lv_obj_add_flag(s_dots_box, LV_OBJ_FLAG_HIDDEN);
@@ -326,9 +326,9 @@ void clock_faces_update(const struct tm *t, uint64_t frame_ms)
     s_ready = true;
 }
 
-bool clock_faces_ready(void) { return s_ready; }
+bool clock_views_ready(void) { return s_ready; }
 
-void clock_faces_select(int face)
+void clock_views_select(int face)
 {
     if (face < 0 || face >= CLOCK_FACE_COUNT) return;
     if (face != s_face) show_face(face);
@@ -336,7 +336,7 @@ void clock_faces_select(int face)
     refresh_dots();
 }
 
-void clock_faces_step(int delta)
+void clock_views_step(int delta)
 {
-    clock_faces_select((s_face + delta + CLOCK_FACE_COUNT) % CLOCK_FACE_COUNT);
+    clock_views_select((s_face + delta + CLOCK_FACE_COUNT) % CLOCK_FACE_COUNT);
 }

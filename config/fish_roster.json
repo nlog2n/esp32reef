@@ -1,0 +1,38 @@
+{
+  "tide": {
+    "name": "Tide",
+    "species": "whale",
+    "starting_width_px": 90,
+    "colors": { "body": "#459FFF", "fin": "#2C64C7", "marking": "#A6E5FF" },
+    "spawn": { "x": 190, "y": 195, "facing": "right" },
+    "cruising_depth": 195,
+    "phase_radians": 0
+  },
+  "bubbles": {
+    "name": "Bubbles",
+    "species": "yellow_reef_fish",
+    "starting_width_px": 54,
+    "colors": { "body": "#E5C62F", "fin": "#BE9E1B", "marking": "#FFE568" },
+    "spawn": { "x": 470, "y": 385, "facing": "left" },
+    "cruising_depth": 385,
+    "phase_radians": 1.6
+  },
+  "ruby": {
+    "name": "Ruby",
+    "species": "goldfish",
+    "starting_width_px": 70,
+    "colors": { "body": "#F34D54", "fin": "#B8283C", "marking": "#FF9D95" },
+    "spawn": { "x": 750, "y": 265, "facing": "left" },
+    "cruising_depth": 265,
+    "phase_radians": 3.1
+  },
+  "pippin": {
+    "name": "Pippin",
+    "species": "clownfish",
+    "starting_width_px": 40,
+    "colors": { "body": "#F786C4", "fin": "#C94D99", "marking": "#FFD1E9" },
+    "spawn": { "x": 335, "y": 310, "facing": "right" },
+    "cruising_depth": 310,
+    "phase_radians": 4.7
+  }
+}

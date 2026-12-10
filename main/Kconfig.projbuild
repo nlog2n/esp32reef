@@ -9,3 +9,9 @@ menu "ESP32 clock"
         string "NTP server"
         default "pool.ntp.org"
 endmenu
+
+# The locked video dependencies reference this option during component
+# resolution. Use the standard H.264 provider on this board.
+config ESP_VIDEO_USE_CUSTOMIZED_ESP_H264_VERSION
+    bool "Use customized ESP H.264 provider"
+    default n

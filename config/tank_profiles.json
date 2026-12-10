@@ -1,0 +1,3186 @@
+{
+  "active_profile": "planted_reef",
+  "profiles": {
+    "planted_reef": {
+      "background": {
+        "top": "#102832",
+        "bottom": "#050E10"
+      },
+      "floor": {
+        "y": 556,
+        "base_color": "#312E29",
+        "pebble_shadow": "#262822",
+        "pebble_colors": [
+          "#46443B",
+          "#675846",
+          "#8D765C",
+          "#A99579",
+          "#646654",
+          "#877B69"
+        ]
+      },
+      "seaweed": {
+        "ribbon_width": "wide",
+        "ribbon_shade": "#20533B",
+        "ribbon_light": "#3B8050",
+        "secondary_shade": "#12382C",
+        "secondary_light": "#205A40",
+        "stalk_color": "#366842",
+        "leaf_light": "#538653",
+        "leaf_shade": "#295C3C",
+        "ribbons": [
+          {"x": 42, "height": 142, "lean": 19},
+          {"x": 77, "height": 238, "lean": -18},
+          {"x": 113, "height": 174, "lean": 19},
+          {"x": 895, "height": 160, "lean": -18},
+          {"x": 936, "height": 225, "lean": 19},
+          {"x": 977, "height": 192, "lean": -18}
+        ],
+        "stems": [
+          {"x": 147, "height": 196, "phase": 0},
+          {"x": 187, "height": 153, "phase": 1.5},
+          {"x": 832, "height": 166, "phase": 2.2},
+          {"x": 874, "height": 219, "phase": 3.3}
+        ]
+      },
+      "coral": {
+        "base_color": "#994643",
+        "tip_color": "#CE7770",
+        "placements": [
+          {"x": 169, "floor_offset": 12, "direction": 1},
+          {"x": 854, "floor_offset": 14, "direction": -1}
+        ]
+      },
+      "rocks": {
+        "colors": [
+          "#514E42",
+          "#716956",
+          "#353A32",
+          "#82816A"
+        ],
+        "placements": [
+          {"x": 23, "floor_offset": 15, "width": 99, "height": 31},
+          {"x": 115, "floor_offset": 19, "width": 83, "height": 21},
+          {"x": 857, "floor_offset": 19, "width": 144, "height": 43},
+          {"x": 791, "floor_offset": 26, "width": 77, "height": 23}
+        ]
+      }
+    },
+    "slim_seaweed": {
+      "background": {
+        "top": "#102832",
+        "bottom": "#050E10"
+      },
+      "floor": {
+        "y": 556,
+        "base_color": "#312E29",
+        "pebble_shadow": "#262822",
+        "pebble_colors": [
+          "#46443B",
+          "#675846",
+          "#8D765C",
+          "#A99579",
+          "#646654",
+          "#877B69"
+        ]
+      },
+      "seaweed": {
+        "ribbon_width": "slim",
+        "ribbon_shade": "#20533B",
+        "ribbon_light": "#4D9A58",
+        "secondary_shade": "#732D36",
+        "secondary_light": "#C35457",
+        "stalk_color": "#366842",
+        "leaf_light": "#538653",
+        "leaf_shade": "#295C3C",
+        "ribbons": [
+          {"x": 42, "height": 142, "lean": 19},
+          {"x": 77, "height": 238, "lean": -18},
+          {"x": 113, "height": 174, "lean": 19},
+          {"x": 895, "height": 160, "lean": -18},
+          {"x": 936, "height": 225, "lean": 19},
+          {"x": 977, "height": 192, "lean": -18}
+        ],
+        "stems": []
+      },
+      "coral": {
+        "base_color": "#994643",
+        "tip_color": "#CE7770",
+        "placements": [
+          {"x": 169, "floor_offset": 12, "direction": 1},
+          {"x": 854, "floor_offset": 14, "direction": -1}
+        ]
+      },
+      "rocks": {
+        "colors": [
+          "#514E42",
+          "#716956",
+          "#353A32",
+          "#82816A"
+        ],
+        "placements": [
+          {"x": 23, "floor_offset": 15, "width": 99, "height": 31},
+          {"x": 115, "floor_offset": 19, "width": 83, "height": 21},
+          {"x": 857, "floor_offset": 19, "width": 144, "height": 43},
+          {"x": 791, "floor_offset": 26, "width": 77, "height": 23}
+        ]
+      }
+    },
+    "plaza_i2rsqptt6d6q": {
+      "display_name": "The Suffering of Light",
+      "source": {
+        "url": "https://equarium.app/tank.html?id=i2rsqptt6d6q",
+        "water": "fresh",
+        "substrate": "gold",
+        "lighting": "warm"
+      },
+      "background": {
+        "top": "#2D3221",
+        "bottom": "#12140B"
+      },
+      "floor": {
+        "y": 556,
+        "base_color": "#5B452B",
+        "pebble_shadow": "#3C2E1C",
+        "pebble_colors": [
+          "#846135",
+          "#AC8750",
+          "#D0A75F",
+          "#C39354"
+        ]
+      },
+      "seaweed": {
+        "ribbon_width": "slim",
+        "ribbon_shade": "#20533B",
+        "ribbon_light": "#4D9A58",
+        "secondary_shade": "#2C5534",
+        "secondary_light": "#65944F",
+        "stalk_color": "#366842",
+        "leaf_light": "#538653",
+        "leaf_shade": "#295C3C",
+        "ribbons": [
+          {"x": 199, "height": 285, "lean": -18},
+          {"x": 234, "height": 285, "lean": 19},
+          {"x": 270, "height": 285, "lean": -18},
+          {"x": 305, "height": 285, "lean": 19},
+          {"x": 341, "height": 285, "lean": -18},
+          {"x": 376, "height": 285, "lean": 19},
+          {"x": 412, "height": 285, "lean": -18},
+          {"x": 792, "height": 285, "lean": 19},
+          {"x": 796, "height": 285, "lean": -18},
+          {"x": 803, "height": 285, "lean": -18}
+        ],
+        "stems": [
+          {"x": 92, "height": 272, "phase": 2.84},
+          {"x": 205, "height": 285, "phase": 3.66},
+          {"x": 240, "height": 285, "phase": 4.11},
+          {"x": 311, "height": 285, "phase": 5.01},
+          {"x": 346, "height": 285, "phase": 5.46},
+          {"x": 382, "height": 275, "phase": 5.91},
+          {"x": 417, "height": 275, "phase": 0.08},
+          {"x": 825, "height": 285, "phase": 0.12},
+          {"x": 867, "height": 285, "phase": 0.57},
+          {"x": 908, "height": 285, "phase": 1.02},
+          {"x": 955, "height": 285, "phase": 1.47},
+          {"x": 967, "height": 285, "phase": 3.27}
+        ]
+      },
+      "coral": {
+        "base_color": "#994643",
+        "tip_color": "#CE7770",
+        "placements": []
+      },
+      "rocks": {
+        "colors": [
+          "#6D5334",
+          "#876640",
+          "#4C3924",
+          "#987348"
+        ],
+        "placements": [
+          {"x": 34, "floor_offset": 9, "width": 70, "height": 89},
+          {"x": 40, "floor_offset": 13, "width": 70, "height": 89},
+          {"x": 40, "floor_offset": 5, "width": 70, "height": 89},
+          {"x": 41, "floor_offset": 9, "width": 68, "height": 99},
+          {"x": 45, "floor_offset": 17, "width": 70, "height": 89},
+          {"x": 46, "floor_offset": 13, "width": 68, "height": 99},
+          {"x": 46, "floor_offset": 5, "width": 68, "height": 99},
+          {"x": 52, "floor_offset": 17, "width": 68, "height": 99},
+          {"x": 52, "floor_offset": 2, "width": 68, "height": 99},
+          {"x": 117, "floor_offset": 16, "width": 68, "height": 85},
+          {"x": 126, "floor_offset": 16, "width": 63, "height": 94},
+          {"x": 174, "floor_offset": 17, "width": 63, "height": 54},
+          {"x": 220, "floor_offset": 17, "width": 52, "height": 44},
+          {"x": 415, "floor_offset": 8, "width": 65, "height": 97},
+          {"x": 458, "floor_offset": 14, "width": 61, "height": 65},
+          {"x": 491, "floor_offset": 16, "width": 54, "height": 46},
+          {"x": 868, "floor_offset": 16, "width": 68, "height": 58},
+          {"x": 910, "floor_offset": 16, "width": 68, "height": 69}
+        ]
+      }
+    },
+    "plaza_tvebwek6qgdz": {
+      "display_name": "虾",
+      "menu_name": "Shrimp",
+      "source": {
+        "url": "https://equarium.app/tank.html?id=tvebwek6qgdz",
+        "water": "fresh",
+        "substrate": "none",
+        "lighting": "default"
+      },
+      "background": {
+        "top": "#20343A",
+        "bottom": "#0B1419"
+      },
+      "floor": {
+        "y": 566,
+        "base_color": "#111B20",
+        "pebble_shadow": "#0B1215",
+        "pebble_colors": []
+      },
+      "seaweed": {
+        "ribbon_width": "slim",
+        "ribbon_shade": "#20533B",
+        "ribbon_light": "#4D9A58",
+        "secondary_shade": "#2C5534",
+        "secondary_light": "#65944F",
+        "stalk_color": "#366842",
+        "leaf_light": "#538653",
+        "leaf_shade": "#295C3C",
+        "ribbons": [
+          {"x": 66, "height": 120, "lean": -18},
+          {"x": 106, "height": 237, "lean": -18},
+          {"x": 146, "height": 285, "lean": 19},
+          {"x": 224, "height": 142, "lean": 19},
+          {"x": 467, "height": 111, "lean": -18}
+        ],
+        "stems": [
+          {"x": 96, "height": 285, "phase": 4.58},
+          {"x": 255, "height": 285, "phase": 5.93},
+          {"x": 303, "height": 285, "phase": 0.98},
+          {"x": 403, "height": 285, "phase": 5.03},
+          {"x": 442, "height": 285, "phase": 1.43},
+          {"x": 514, "height": 285, "phase": 0.53},
+          {"x": 592, "height": 285, "phase": 1.88},
+          {"x": 674, "height": 285, "phase": 5.48},
+          {"x": 683, "height": 285, "phase": 2.78},
+          {"x": 752, "height": 285, "phase": 3.23},
+          {"x": 798, "height": 285, "phase": 3.68},
+          {"x": 859, "height": 285, "phase": 4.13}
+        ]
+      },
+      "coral": {
+        "base_color": "#994643",
+        "tip_color": "#CE7770",
+        "placements": []
+      },
+      "rocks": {
+        "colors": [
+          "#142026",
+          "#19282F",
+          "#0E161B",
+          "#1C2D35"
+        ],
+        "placements": [
+          {"x": 4, "floor_offset": 4, "width": 98, "height": 165},
+          {"x": 12, "floor_offset": 2, "width": 83, "height": 165},
+          {"x": 76, "floor_offset": 2, "width": 83, "height": 138},
+          {"x": 106, "floor_offset": 2, "width": 83, "height": 142},
+          {"x": 128, "floor_offset": 16, "width": 17, "height": 28},
+          {"x": 186, "floor_offset": 3, "width": 63, "height": 106},
+          {"x": 223, "floor_offset": 8, "width": 37, "height": 62},
+          {"x": 248, "floor_offset": 2, "width": 62, "height": 104},
+          {"x": 315, "floor_offset": 2, "width": 45, "height": 75},
+          {"x": 346, "floor_offset": 2, "width": 83, "height": 138},
+          {"x": 439, "floor_offset": 2, "width": 55, "height": 92},
+          {"x": 460, "floor_offset": 2, "width": 30, "height": 50},
+          {"x": 512, "floor_offset": 2, "width": 27, "height": 45},
+          {"x": 535, "floor_offset": 2, "width": 36, "height": 60},
+          {"x": 577, "floor_offset": 2, "width": 17, "height": 28},
+          {"x": 601, "floor_offset": 2, "width": 15, "height": 25},
+          {"x": 646, "floor_offset": 2, "width": 13, "height": 8},
+          {"x": 713, "floor_offset": 2, "width": 13, "height": 8}
+        ]
+      }
+    },
+    "plaza_5j8ap7u5w9zi": {
+      "display_name": "海缸",
+      "menu_name": "Marine Tank",
+      "source": {
+        "url": "https://equarium.app/tank.html?id=5j8ap7u5w9zi",
+        "water": "fresh",
+        "substrate": "coral",
+        "lighting": "default"
+      },
+      "background": {
+        "top": "#102832",
+        "bottom": "#050E10"
+      },
+      "floor": {
+        "y": 556,
+        "base_color": "#61594F",
+        "pebble_shadow": "#403B34",
+        "pebble_colors": [
+          "#817869",
+          "#A19788",
+          "#C3B7A5",
+          "#B1A18F"
+        ]
+      },
+      "seaweed": {
+        "ribbon_width": "slim",
+        "ribbon_shade": "#20533B",
+        "ribbon_light": "#4D9A58",
+        "secondary_shade": "#2C5534",
+        "secondary_light": "#65944F",
+        "stalk_color": "#366842",
+        "leaf_light": "#538653",
+        "leaf_shade": "#295C3C",
+        "ribbons": [],
+        "stems": []
+      },
+      "coral": {
+        "base_color": "#994643",
+        "tip_color": "#CE7770",
+        "placements": [
+          {"x": 275, "floor_offset": 7, "direction": 1},
+          {"x": 310, "floor_offset": 6, "direction": 1},
+          {"x": 352, "floor_offset": 7, "direction": -1},
+          {"x": 428, "floor_offset": 5, "direction": 1},
+          {"x": 589, "floor_offset": 8, "direction": 1},
+          {"x": 631, "floor_offset": 9, "direction": -1},
+          {"x": 710, "floor_offset": 8, "direction": 1},
+          {"x": 738, "floor_offset": 11, "direction": -1},
+          {"x": 786, "floor_offset": 7, "direction": 1},
+          {"x": 811, "floor_offset": 12, "direction": -1},
+          {"x": 845, "floor_offset": 10, "direction": -1},
+          {"x": 890, "floor_offset": 5, "direction": 1}
+        ]
+      },
+      "rocks": {
+        "colors": [
+          "#746B5F",
+          "#908475",
+          "#514A42",
+          "#A29584"
+        ],
+        "placements": [
+          {"x": 141, "floor_offset": 7, "width": 28, "height": 22},
+          {"x": 221, "floor_offset": 5, "width": 73, "height": 55},
+          {"x": 272, "floor_offset": 6, "width": 104, "height": 79},
+          {"x": 287, "floor_offset": 7, "width": 54, "height": 55},
+          {"x": 292, "floor_offset": 4, "width": 50, "height": 38},
+          {"x": 313, "floor_offset": 8, "width": 67, "height": 51},
+          {"x": 326, "floor_offset": 9, "width": 26, "height": 19},
+          {"x": 426, "floor_offset": 4, "width": 28, "height": 21},
+          {"x": 463, "floor_offset": 5, "width": 18, "height": 14},
+          {"x": 514, "floor_offset": 6, "width": 22, "height": 17},
+          {"x": 559, "floor_offset": 8, "width": 84, "height": 64},
+          {"x": 590, "floor_offset": 6, "width": 88, "height": 67},
+          {"x": 634, "floor_offset": 10, "width": 97, "height": 74},
+          {"x": 673, "floor_offset": 8, "width": 145, "height": 110},
+          {"x": 721, "floor_offset": 7, "width": 61, "height": 69},
+          {"x": 792, "floor_offset": 7, "width": 58, "height": 66},
+          {"x": 826, "floor_offset": 3, "width": 23, "height": 18},
+          {"x": 838, "floor_offset": 12, "width": 29, "height": 22}
+        ]
+      }
+    },
+    "plaza_j3x9sjkfwrue": {
+      "display_name": "低端鱼口",
+      "menu_name": "Budget Fishkeeping",
+      "source": {
+        "url": "https://equarium.app/tank.html?id=j3x9sjkfwrue",
+        "water": "fresh",
+        "substrate": "black",
+        "lighting": "default"
+      },
+      "background": {
+        "top": "#102832",
+        "bottom": "#050E10"
+      },
+      "floor": {
+        "y": 556,
+        "base_color": "#151617",
+        "pebble_shadow": "#0E0F0F",
+        "pebble_colors": [
+          "#23272A",
+          "#353A3C",
+          "#404243",
+          "#282B2E"
+        ]
+      },
+      "seaweed": {
+        "ribbon_width": "slim",
+        "ribbon_shade": "#20533B",
+        "ribbon_light": "#4D9A58",
+        "secondary_shade": "#2C5534",
+        "secondary_light": "#65944F",
+        "stalk_color": "#366842",
+        "leaf_light": "#538653",
+        "leaf_shade": "#295C3C",
+        "ribbons": [
+          {"x": 132, "height": 24, "lean": -18},
+          {"x": 147, "height": 28, "lean": -18},
+          {"x": 360, "height": 23, "lean": 19},
+          {"x": 459, "height": 285, "lean": 19},
+          {"x": 664, "height": 285, "lean": 19},
+          {"x": 694, "height": 23, "lean": -18},
+          {"x": 862, "height": 26, "lean": 19},
+          {"x": 892, "height": 27, "lean": 19},
+          {"x": 945, "height": 285, "lean": -18}
+        ],
+        "stems": [
+          {"x": 102, "height": 227, "phase": 0.47},
+          {"x": 140, "height": 97, "phase": 3.62},
+          {"x": 185, "height": 45, "phase": 2.78},
+          {"x": 299, "height": 48, "phase": 1.43},
+          {"x": 390, "height": 114, "phase": 4.07},
+          {"x": 459, "height": 64, "phase": 5.4},
+          {"x": 527, "height": 285, "phase": 4.15},
+          {"x": 634, "height": 285, "phase": 4.6},
+          {"x": 679, "height": 46, "phase": 4.13},
+          {"x": 702, "height": 52, "phase": 4.97},
+          {"x": 770, "height": 244, "phase": 2.27},
+          {"x": 884, "height": 227, "phase": 2.72}
+        ]
+      },
+      "coral": {
+        "base_color": "#994643",
+        "tip_color": "#CE7770",
+        "placements": []
+      },
+      "rocks": {
+        "colors": [
+          "#191A1C",
+          "#1F2122",
+          "#111213",
+          "#232526"
+        ],
+        "placements": [
+          {"x": 101, "floor_offset": 5, "width": 122, "height": 92},
+          {"x": 168, "floor_offset": 9, "width": 35, "height": 26},
+          {"x": 225, "floor_offset": 8, "width": 26, "height": 20},
+          {"x": 230, "floor_offset": 7, "width": 93, "height": 70},
+          {"x": 287, "floor_offset": 6, "width": 87, "height": 66},
+          {"x": 294, "floor_offset": 8, "width": 26, "height": 20},
+          {"x": 358, "floor_offset": 14, "width": 35, "height": 26},
+          {"x": 606, "floor_offset": 13, "width": 41, "height": 31},
+          {"x": 697, "floor_offset": 8, "width": 87, "height": 66},
+          {"x": 699, "floor_offset": 9, "width": 23, "height": 18},
+          {"x": 749, "floor_offset": 8, "width": 104, "height": 97},
+          {"x": 813, "floor_offset": 8, "width": 99, "height": 75},
+          {"x": 893, "floor_offset": 10, "width": 29, "height": 22}
+        ]
+      }
+    },
+    "plaza_fudueinem4b4": {
+      "display_name": "南美",
+      "menu_name": "South America",
+      "source": {
+        "url": "https://equarium.app/tank.html?id=fudueinem4b4",
+        "water": "fresh",
+        "substrate": "river",
+        "lighting": "default"
+      },
+      "background": {
+        "top": "#20343A",
+        "bottom": "#0B1419"
+      },
+      "floor": {
+        "y": 556,
+        "base_color": "#39362F",
+        "pebble_shadow": "#26241F",
+        "pebble_colors": [
+          "#535042",
+          "#756350",
+          "#806F5B",
+          "#625D50",
+          "#9A866A"
+        ]
+      },
+      "seaweed": {
+        "ribbon_width": "slim",
+        "ribbon_shade": "#20533B",
+        "ribbon_light": "#4D9A58",
+        "secondary_shade": "#2C5534",
+        "secondary_light": "#65944F",
+        "stalk_color": "#366842",
+        "leaf_light": "#538653",
+        "leaf_shade": "#295C3C",
+        "ribbons": [],
+        "stems": [
+          {"x": 64, "height": 64, "phase": 4.95},
+          {"x": 87, "height": 218, "phase": 5.42},
+          {"x": 135, "height": 75, "phase": 0.9},
+          {"x": 200, "height": 41, "phase": 5.85},
+          {"x": 272, "height": 218, "phase": 5.87},
+          {"x": 282, "height": 58, "phase": 1.8},
+          {"x": 356, "height": 75, "phase": 4.5},
+          {"x": 374, "height": 58, "phase": 2.25},
+          {"x": 449, "height": 218, "phase": 0.04},
+          {"x": 536, "height": 58, "phase": 2.7},
+          {"x": 605, "height": 172, "phase": 4.97},
+          {"x": 653, "height": 41, "phase": 3.15}
+        ]
+      },
+      "coral": {
+        "base_color": "#994643",
+        "tip_color": "#CE7770",
+        "placements": []
+      },
+      "rocks": {
+        "colors": [
+          "#444138",
+          "#545046",
+          "#2F2D27",
+          "#5F5A4E"
+        ],
+        "placements": [
+          {"x": 88, "floor_offset": 3, "width": 160, "height": 127},
+          {"x": 93, "floor_offset": 11, "width": 28, "height": 21},
+          {"x": 99, "floor_offset": 14, "width": 13, "height": 8},
+          {"x": 101, "floor_offset": 13, "width": 20, "height": 15},
+          {"x": 137, "floor_offset": 10, "width": 20, "height": 15},
+          {"x": 148, "floor_offset": 9, "width": 20, "height": 15},
+          {"x": 177, "floor_offset": 12, "width": 13, "height": 9},
+          {"x": 227, "floor_offset": 11, "width": 13, "height": 8},
+          {"x": 387, "floor_offset": 5, "width": 87, "height": 66},
+          {"x": 784, "floor_offset": 4, "width": 29, "height": 22}
+        ]
+      }
+    },
+    "plaza_27mjc9294s4q": {
+      "display_name": "第一城",
+      "menu_name": "First City",
+      "source": {
+        "url": "https://equarium.app/tank.html?id=27mjc9294s4q",
+        "water": "fresh",
+        "substrate": "grey",
+        "lighting": "default"
+      },
+      "background": {
+        "top": "#102832",
+        "bottom": "#050E10"
+      },
+      "floor": {
+        "y": 556,
+        "base_color": "#3E4140",
+        "pebble_shadow": "#292B2A",
+        "pebble_colors": [
+          "#666966",
+          "#858785",
+          "#9B9D98",
+          "#747770"
+        ]
+      },
+      "seaweed": {
+        "ribbon_width": "slim",
+        "ribbon_shade": "#20533B",
+        "ribbon_light": "#4D9A58",
+        "secondary_shade": "#2C5534",
+        "secondary_light": "#65944F",
+        "stalk_color": "#366842",
+        "leaf_light": "#538653",
+        "leaf_shade": "#295C3C",
+        "ribbons": [
+          {"x": 288, "height": 285, "lean": 19},
+          {"x": 338, "height": 285, "lean": -18},
+          {"x": 605, "height": 285, "lean": -18},
+          {"x": 721, "height": 285, "lean": -18},
+          {"x": 732, "height": 285, "lean": 19},
+          {"x": 780, "height": 285, "lean": 19},
+          {"x": 802, "height": 285, "lean": 19},
+          {"x": 932, "height": 285, "lean": -18},
+          {"x": 949, "height": 285, "lean": -18},
+          {"x": 949, "height": 285, "lean": 19}
+        ],
+        "stems": [
+          {"x": 209, "height": 97, "phase": 0.51},
+          {"x": 240, "height": 105, "phase": 5.89},
+          {"x": 251, "height": 95, "phase": 0.96},
+          {"x": 267, "height": 88, "phase": 0.06},
+          {"x": 575, "height": 78, "phase": 5.44},
+          {"x": 581, "height": 79, "phase": 4.99},
+          {"x": 668, "height": 88, "phase": 1.41},
+          {"x": 686, "height": 75, "phase": 1.86}
+        ]
+      },
+      "coral": {
+        "base_color": "#994643",
+        "tip_color": "#CE7770",
+        "placements": []
+      },
+      "rocks": {
+        "colors": [
+          "#4A4E4D",
+          "#5C605F",
+          "#333635",
+          "#686D6B"
+        ],
+        "placements": [
+          {"x": 82, "floor_offset": 11, "width": 21, "height": 16},
+          {"x": 123, "floor_offset": 9, "width": 41, "height": 31},
+          {"x": 214, "floor_offset": 15, "width": 13, "height": 9},
+          {"x": 309, "floor_offset": 15, "width": 34, "height": 26},
+          {"x": 311, "floor_offset": 8, "width": 40, "height": 31},
+          {"x": 335, "floor_offset": 9, "width": 116, "height": 88},
+          {"x": 423, "floor_offset": 13, "width": 99, "height": 75},
+          {"x": 495, "floor_offset": 10, "width": 21, "height": 16},
+          {"x": 554, "floor_offset": 10, "width": 41, "height": 31},
+          {"x": 563, "floor_offset": 10, "width": 36, "height": 27},
+          {"x": 645, "floor_offset": 9, "width": 70, "height": 53},
+          {"x": 662, "floor_offset": 8, "width": 18, "height": 14},
+          {"x": 663, "floor_offset": 7, "width": 40, "height": 30},
+          {"x": 667, "floor_offset": 14, "width": 19, "height": 14},
+          {"x": 707, "floor_offset": 6, "width": 19, "height": 15},
+          {"x": 747, "floor_offset": 15, "width": 27, "height": 20},
+          {"x": 895, "floor_offset": 11, "width": 17, "height": 13},
+          {"x": 934, "floor_offset": 11, "width": 13, "height": 9}
+        ]
+      }
+    },
+    "plaza_hw28unkezs6p": {
+      "display_name": "seapower",
+      "source": {
+        "url": "https://equarium.app/tank.html?id=hw28unkezs6p",
+        "water": "fresh",
+        "substrate": "coral",
+        "lighting": "default"
+      },
+      "background": {
+        "top": "#30352A",
+        "bottom": "#141A13"
+      },
+      "floor": {
+        "y": 556,
+        "base_color": "#61594F",
+        "pebble_shadow": "#403B34",
+        "pebble_colors": [
+          "#817869",
+          "#A19788",
+          "#C3B7A5",
+          "#B1A18F"
+        ]
+      },
+      "seaweed": {
+        "ribbon_width": "slim",
+        "ribbon_shade": "#20533B",
+        "ribbon_light": "#4D9A58",
+        "secondary_shade": "#2C5534",
+        "secondary_light": "#65944F",
+        "stalk_color": "#366842",
+        "leaf_light": "#538653",
+        "leaf_shade": "#295C3C",
+        "ribbons": [],
+        "stems": []
+      },
+      "coral": {
+        "base_color": "#994643",
+        "tip_color": "#CE7770",
+        "placements": [
+          {"x": 435, "floor_offset": 13, "direction": 1},
+          {"x": 470, "floor_offset": 13, "direction": 1},
+          {"x": 541, "floor_offset": 9, "direction": -1},
+          {"x": 631, "floor_offset": 7, "direction": -1},
+          {"x": 676, "floor_offset": 11, "direction": -1},
+          {"x": 735, "floor_offset": 8, "direction": 1},
+          {"x": 746, "floor_offset": 8, "direction": -1},
+          {"x": 764, "floor_offset": 10, "direction": -1},
+          {"x": 765, "floor_offset": 14, "direction": 1},
+          {"x": 828, "floor_offset": 9, "direction": -1},
+          {"x": 830, "floor_offset": 5, "direction": 1},
+          {"x": 846, "floor_offset": 8, "direction": -1}
+        ]
+      },
+      "rocks": {
+        "colors": [
+          "#746B5F",
+          "#908475",
+          "#514A42",
+          "#A29584"
+        ],
+        "placements": [
+          {"x": 397, "floor_offset": 7, "width": 25, "height": 19},
+          {"x": 507, "floor_offset": 5, "width": 84, "height": 64},
+          {"x": 550, "floor_offset": 9, "width": 80, "height": 90},
+          {"x": 578, "floor_offset": 7, "width": 72, "height": 77},
+          {"x": 597, "floor_offset": 8, "width": 145, "height": 110},
+          {"x": 612, "floor_offset": 11, "width": 97, "height": 74},
+          {"x": 635, "floor_offset": 14, "width": 14, "height": 11},
+          {"x": 640, "floor_offset": 3, "width": 27, "height": 20},
+          {"x": 645, "floor_offset": 10, "width": 18, "height": 14},
+          {"x": 786, "floor_offset": 7, "width": 106, "height": 81},
+          {"x": 791, "floor_offset": 7, "width": 85, "height": 65},
+          {"x": 866, "floor_offset": 5, "width": 30, "height": 23},
+          {"x": 875, "floor_offset": 10, "width": 17, "height": 13}
+        ]
+      }
+    },
+    "plaza_vbxjtcs3v4pj": {
+      "display_name": "梦想渔港",
+      "menu_name": "Dream Fishing Harbor",
+      "source": {
+        "url": "https://equarium.app/tank.html?id=vbxjtcs3v4pj",
+        "water": "fresh",
+        "substrate": "coral",
+        "lighting": "default"
+      },
+      "background": {
+        "top": "#102832",
+        "bottom": "#050E10"
+      },
+      "floor": {
+        "y": 556,
+        "base_color": "#61594F",
+        "pebble_shadow": "#403B34",
+        "pebble_colors": [
+          "#817869",
+          "#A19788",
+          "#C3B7A5",
+          "#B1A18F"
+        ]
+      },
+      "seaweed": {
+        "ribbon_width": "slim",
+        "ribbon_shade": "#20533B",
+        "ribbon_light": "#4D9A58",
+        "secondary_shade": "#2C5534",
+        "secondary_light": "#65944F",
+        "stalk_color": "#366842",
+        "leaf_light": "#538653",
+        "leaf_shade": "#295C3C",
+        "ribbons": [],
+        "stems": []
+      },
+      "coral": {
+        "base_color": "#994643",
+        "tip_color": "#CE7770",
+        "placements": [
+          {"x": 218, "floor_offset": 5, "direction": 1},
+          {"x": 286, "floor_offset": 9, "direction": -1},
+          {"x": 328, "floor_offset": 13, "direction": -1},
+          {"x": 384, "floor_offset": 9, "direction": -1},
+          {"x": 476, "floor_offset": 9, "direction": -1},
+          {"x": 516, "floor_offset": 8, "direction": -1},
+          {"x": 520, "floor_offset": 13, "direction": 1},
+          {"x": 680, "floor_offset": 5, "direction": 1},
+          {"x": 747, "floor_offset": 7, "direction": -1},
+          {"x": 777, "floor_offset": 9, "direction": 1},
+          {"x": 865, "floor_offset": 7, "direction": -1},
+          {"x": 898, "floor_offset": 7, "direction": -1}
+        ]
+      },
+      "rocks": {
+        "colors": [
+          "#746B5F",
+          "#908475",
+          "#514A42",
+          "#A29584"
+        ],
+        "placements": [
+          {"x": 78, "floor_offset": 13, "width": 24, "height": 18},
+          {"x": 150, "floor_offset": 5, "width": 23, "height": 18},
+          {"x": 196, "floor_offset": 11, "width": 23, "height": 18},
+          {"x": 246, "floor_offset": 10, "width": 83, "height": 63},
+          {"x": 290, "floor_offset": 8, "width": 145, "height": 110},
+          {"x": 318, "floor_offset": 7, "width": 63, "height": 75},
+          {"x": 395, "floor_offset": 8, "width": 59, "height": 70},
+          {"x": 425, "floor_offset": 6, "width": 88, "height": 67},
+          {"x": 490, "floor_offset": 4, "width": 23, "height": 17},
+          {"x": 568, "floor_offset": 6, "width": 17, "height": 13},
+          {"x": 664, "floor_offset": 7, "width": 49, "height": 37},
+          {"x": 710, "floor_offset": 8, "width": 57, "height": 43},
+          {"x": 716, "floor_offset": 8, "width": 66, "height": 50},
+          {"x": 731, "floor_offset": 6, "width": 104, "height": 79},
+          {"x": 742, "floor_offset": 7, "width": 50, "height": 55},
+          {"x": 777, "floor_offset": 10, "width": 27, "height": 20},
+          {"x": 879, "floor_offset": 4, "width": 22, "height": 17},
+          {"x": 916, "floor_offset": 7, "width": 28, "height": 22}
+        ]
+      }
+    },
+    "plaza_fuz3sypwqcn5": {
+      "display_name": "001",
+      "source": {
+        "url": "https://equarium.app/tank.html?id=fuz3sypwqcn5",
+        "water": "fresh",
+        "substrate": "none",
+        "lighting": "default"
+      },
+      "background": {
+        "top": "#194054",
+        "bottom": "#081E29"
+      },
+      "floor": {
+        "y": 566,
+        "base_color": "#111B20",
+        "pebble_shadow": "#0B1215",
+        "pebble_colors": []
+      },
+      "seaweed": {
+        "ribbon_width": "slim",
+        "ribbon_shade": "#20533B",
+        "ribbon_light": "#4D9A58",
+        "secondary_shade": "#2C5534",
+        "secondary_light": "#65944F",
+        "stalk_color": "#366842",
+        "leaf_light": "#538653",
+        "leaf_shade": "#295C3C",
+        "ribbons": [],
+        "stems": []
+      },
+      "coral": {
+        "base_color": "#994643",
+        "tip_color": "#CE7770",
+        "placements": []
+      },
+      "rocks": {
+        "colors": [
+          "#142026",
+          "#19282F",
+          "#0E161B",
+          "#1C2D35"
+        ],
+        "placements": [
+          {"x": 118, "floor_offset": 13, "width": 43, "height": 50},
+          {"x": 156, "floor_offset": 10, "width": 60, "height": 79},
+          {"x": 253, "floor_offset": 9, "width": 93, "height": 128},
+          {"x": 278, "floor_offset": 9, "width": 102, "height": 119},
+          {"x": 283, "floor_offset": 8, "width": 36, "height": 78},
+          {"x": 293, "floor_offset": 9, "width": 71, "height": 112},
+          {"x": 300, "floor_offset": 8, "width": 56, "height": 65},
+          {"x": 384, "floor_offset": 8, "width": 51, "height": 95},
+          {"x": 436, "floor_offset": 9, "width": 33, "height": 47},
+          {"x": 481, "floor_offset": 10, "width": 29, "height": 34},
+          {"x": 607, "floor_offset": 7, "width": 51, "height": 60},
+          {"x": 692, "floor_offset": 6, "width": 67, "height": 95},
+          {"x": 755, "floor_offset": 7, "width": 67, "height": 106},
+          {"x": 760, "floor_offset": 6, "width": 80, "height": 94},
+          {"x": 764, "floor_offset": 6, "width": 71, "height": 96},
+          {"x": 774, "floor_offset": 13, "width": 56, "height": 65},
+          {"x": 800, "floor_offset": 9, "width": 67, "height": 90},
+          {"x": 852, "floor_offset": 13, "width": 43, "height": 50}
+        ]
+      }
+    },
+    "plaza_svzvb88xsz4w": {
+      "display_name": "黑缸",
+      "menu_name": "Black Tank",
+      "source": {
+        "url": "https://equarium.app/tank.html?id=svzvb88xsz4w",
+        "water": "fresh",
+        "substrate": "soil",
+        "lighting": "default"
+      },
+      "background": {
+        "top": "#312D22",
+        "bottom": "#17130D"
+      },
+      "floor": {
+        "y": 556,
+        "base_color": "#30231D",
+        "pebble_shadow": "#201713",
+        "pebble_colors": [
+          "#493628",
+          "#614735",
+          "#78604A",
+          "#4E392E"
+        ]
+      },
+      "seaweed": {
+        "ribbon_width": "slim",
+        "ribbon_shade": "#20533B",
+        "ribbon_light": "#4D9A58",
+        "secondary_shade": "#2C5534",
+        "secondary_light": "#65944F",
+        "stalk_color": "#366842",
+        "leaf_light": "#538653",
+        "leaf_shade": "#295C3C",
+        "ribbons": [
+          {"x": 86, "height": 285, "lean": 19},
+          {"x": 162, "height": 285, "lean": -18},
+          {"x": 213, "height": 285, "lean": -18},
+          {"x": 234, "height": 285, "lean": 19}
+        ],
+        "stems": [
+          {"x": 92, "height": 49, "phase": 3.19},
+          {"x": 159, "height": 49, "phase": 4.97},
+          {"x": 208, "height": 49, "phase": 4.09},
+          {"x": 260, "height": 49, "phase": 1.41},
+          {"x": 351, "height": 72, "phase": 2.7},
+          {"x": 362, "height": 49, "phase": 0.92},
+          {"x": 505, "height": 63, "phase": 0.45},
+          {"x": 636, "height": 66, "phase": 0.9},
+          {"x": 666, "height": 122, "phase": 0.0},
+          {"x": 809, "height": 49, "phase": 2.31},
+          {"x": 874, "height": 49, "phase": 3.62},
+          {"x": 932, "height": 49, "phase": 4.07}
+        ]
+      },
+      "coral": {
+        "base_color": "#994643",
+        "tip_color": "#CE7770",
+        "placements": []
+      },
+      "rocks": {
+        "colors": [
+          "#3A2A23",
+          "#47342B",
+          "#281D18",
+          "#503A30"
+        ],
+        "placements": []
+      }
+    },
+    "plaza_exprmjdmq7gc": {
+      "display_name": "serval",
+      "source": {
+        "url": "https://equarium.app/tank.html?id=exprmjdmq7gc",
+        "water": "fresh",
+        "substrate": "river",
+        "lighting": "default"
+      },
+      "background": {
+        "top": "#20343A",
+        "bottom": "#0B1419"
+      },
+      "floor": {
+        "y": 556,
+        "base_color": "#39362F",
+        "pebble_shadow": "#26241F",
+        "pebble_colors": [
+          "#535042",
+          "#756350",
+          "#806F5B",
+          "#625D50",
+          "#9A866A"
+        ]
+      },
+      "seaweed": {
+        "ribbon_width": "slim",
+        "ribbon_shade": "#20533B",
+        "ribbon_light": "#4D9A58",
+        "secondary_shade": "#2C5534",
+        "secondary_light": "#65944F",
+        "stalk_color": "#366842",
+        "leaf_light": "#538653",
+        "leaf_shade": "#295C3C",
+        "ribbons": [],
+        "stems": [
+          {"x": 411, "height": 285, "phase": 0.0},
+          {"x": 530, "height": 278, "phase": 2.7},
+          {"x": 676, "height": 223, "phase": 1.8},
+          {"x": 688, "height": 167, "phase": 0.9},
+          {"x": 751, "height": 223, "phase": 1.35},
+          {"x": 778, "height": 167, "phase": 0.45},
+          {"x": 966, "height": 285, "phase": 2.25}
+        ]
+      },
+      "coral": {
+        "base_color": "#994643",
+        "tip_color": "#CE7770",
+        "placements": []
+      },
+      "rocks": {
+        "colors": [
+          "#444138",
+          "#545046",
+          "#2F2D27",
+          "#5F5A4E"
+        ],
+        "placements": []
+      }
+    },
+    "plaza_uhhmbj7cuphf": {
+      "display_name": "以和为龟",
+      "menu_name": "Peaceful Turtle",
+      "source": {
+        "url": "https://equarium.app/tank.html?id=uhhmbj7cuphf",
+        "water": "fresh",
+        "substrate": "coral",
+        "lighting": "default"
+      },
+      "background": {
+        "top": "#102832",
+        "bottom": "#050E10"
+      },
+      "floor": {
+        "y": 556,
+        "base_color": "#61594F",
+        "pebble_shadow": "#403B34",
+        "pebble_colors": [
+          "#817869",
+          "#A19788",
+          "#C3B7A5",
+          "#B1A18F"
+        ]
+      },
+      "seaweed": {
+        "ribbon_width": "slim",
+        "ribbon_shade": "#20533B",
+        "ribbon_light": "#4D9A58",
+        "secondary_shade": "#2C5534",
+        "secondary_light": "#65944F",
+        "stalk_color": "#366842",
+        "leaf_light": "#538653",
+        "leaf_shade": "#295C3C",
+        "ribbons": [],
+        "stems": []
+      },
+      "coral": {
+        "base_color": "#994643",
+        "tip_color": "#CE7770",
+        "placements": [
+          {"x": 161, "floor_offset": 15, "direction": 1},
+          {"x": 242, "floor_offset": 7, "direction": -1},
+          {"x": 313, "floor_offset": 7, "direction": 1},
+          {"x": 368, "floor_offset": 7, "direction": 1},
+          {"x": 428, "floor_offset": 5, "direction": 1},
+          {"x": 586, "floor_offset": 8, "direction": -1},
+          {"x": 631, "floor_offset": 9, "direction": 1},
+          {"x": 676, "floor_offset": 8, "direction": -1},
+          {"x": 697, "floor_offset": 9, "direction": -1},
+          {"x": 754, "floor_offset": 6, "direction": 1},
+          {"x": 835, "floor_offset": 10, "direction": 1},
+          {"x": 890, "floor_offset": 5, "direction": 1}
+        ]
+      },
+      "rocks": {
+        "colors": [
+          "#746B5F",
+          "#908475",
+          "#514A42",
+          "#A29584"
+        ],
+        "placements": [
+          {"x": 221, "floor_offset": 5, "width": 55, "height": 42},
+          {"x": 233, "floor_offset": 8, "width": 60, "height": 46},
+          {"x": 261, "floor_offset": 6, "width": 42, "height": 48},
+          {"x": 272, "floor_offset": 6, "width": 104, "height": 79},
+          {"x": 341, "floor_offset": 15, "width": 16, "height": 12},
+          {"x": 407, "floor_offset": 4, "width": 21, "height": 16},
+          {"x": 470, "floor_offset": 8, "width": 26, "height": 20},
+          {"x": 555, "floor_offset": 11, "width": 26, "height": 19},
+          {"x": 629, "floor_offset": 10, "width": 80, "height": 61},
+          {"x": 630, "floor_offset": 12, "width": 29, "height": 22},
+          {"x": 660, "floor_offset": 5, "width": 67, "height": 51},
+          {"x": 673, "floor_offset": 8, "width": 145, "height": 110},
+          {"x": 687, "floor_offset": 8, "width": 59, "height": 66},
+          {"x": 698, "floor_offset": 6, "width": 59, "height": 71},
+          {"x": 709, "floor_offset": 10, "width": 22, "height": 17},
+          {"x": 740, "floor_offset": 12, "width": 28, "height": 22},
+          {"x": 765, "floor_offset": 3, "width": 22, "height": 17},
+          {"x": 841, "floor_offset": 6, "width": 87, "height": 66}
+        ]
+      }
+    },
+    "plaza_tcj543sq89sp": {
+      "display_name": "SEA",
+      "source": {
+        "url": "https://equarium.app/tank.html?id=tcj543sq89sp",
+        "water": "fresh",
+        "substrate": "coral",
+        "lighting": "moon"
+      },
+      "background": {
+        "top": "#151A39",
+        "bottom": "#070B1D"
+      },
+      "floor": {
+        "y": 556,
+        "base_color": "#61594F",
+        "pebble_shadow": "#403B34",
+        "pebble_colors": [
+          "#817869",
+          "#A19788",
+          "#C3B7A5",
+          "#B1A18F"
+        ]
+      },
+      "seaweed": {
+        "ribbon_width": "slim",
+        "ribbon_shade": "#20533B",
+        "ribbon_light": "#4D9A58",
+        "secondary_shade": "#2C5534",
+        "secondary_light": "#65944F",
+        "stalk_color": "#366842",
+        "leaf_light": "#538653",
+        "leaf_shade": "#295C3C",
+        "ribbons": [],
+        "stems": []
+      },
+      "coral": {
+        "base_color": "#994643",
+        "tip_color": "#CE7770",
+        "placements": [
+          {"x": 77, "floor_offset": 14, "direction": -1},
+          {"x": 98, "floor_offset": 9, "direction": -1},
+          {"x": 143, "floor_offset": 16, "direction": 1},
+          {"x": 318, "floor_offset": 16, "direction": -1},
+          {"x": 382, "floor_offset": 9, "direction": 1},
+          {"x": 446, "floor_offset": 17, "direction": -1},
+          {"x": 511, "floor_offset": 12, "direction": -1},
+          {"x": 678, "floor_offset": 2, "direction": 1},
+          {"x": 682, "floor_offset": 16, "direction": -1},
+          {"x": 686, "floor_offset": 8, "direction": -1},
+          {"x": 850, "floor_offset": 6, "direction": -1},
+          {"x": 890, "floor_offset": 9, "direction": -1}
+        ]
+      },
+      "rocks": {
+        "colors": [
+          "#746B5F",
+          "#908475",
+          "#514A42",
+          "#A29584"
+        ],
+        "placements": [
+          {"x": 52, "floor_offset": 13, "width": 53, "height": 57},
+          {"x": 63, "floor_offset": 7, "width": 91, "height": 99},
+          {"x": 103, "floor_offset": 2, "width": 91, "height": 99},
+          {"x": 267, "floor_offset": 2, "width": 76, "height": 82},
+          {"x": 445, "floor_offset": 2, "width": 73, "height": 79},
+          {"x": 857, "floor_offset": 14, "width": 13, "height": 14}
+        ]
+      }
+    },
+    "plaza_exbnhbybn893": {
+      "display_name": "lrx",
+      "source": {
+        "url": "https://equarium.app/tank.html?id=exbnhbybn893",
+        "water": "fresh",
+        "substrate": "white",
+        "lighting": "default"
+      },
+      "background": {
+        "top": "#102832",
+        "bottom": "#050E10"
+      },
+      "floor": {
+        "y": 556,
+        "base_color": "#777870",
+        "pebble_shadow": "#4F4F4A",
+        "pebble_colors": [
+          "#A5A69C",
+          "#C4C4BA",
+          "#DFDDD3",
+          "#F3F0E6"
+        ]
+      },
+      "seaweed": {
+        "ribbon_width": "slim",
+        "ribbon_shade": "#20533B",
+        "ribbon_light": "#4D9A58",
+        "secondary_shade": "#2C5534",
+        "secondary_light": "#65944F",
+        "stalk_color": "#366842",
+        "leaf_light": "#538653",
+        "leaf_shade": "#295C3C",
+        "ribbons": [
+          {"x": 99, "height": 285, "lean": 19},
+          {"x": 185, "height": 285, "lean": 19},
+          {"x": 374, "height": 37, "lean": 19},
+          {"x": 441, "height": 37, "lean": 19},
+          {"x": 488, "height": 37, "lean": -18},
+          {"x": 536, "height": 37, "lean": -18},
+          {"x": 772, "height": 285, "lean": 19},
+          {"x": 828, "height": 285, "lean": -18},
+          {"x": 859, "height": 285, "lean": -18},
+          {"x": 908, "height": 36, "lean": 19}
+        ],
+        "stems": []
+      },
+      "coral": {
+        "base_color": "#994643",
+        "tip_color": "#CE7770",
+        "placements": []
+      },
+      "rocks": {
+        "colors": [
+          "#8F9086",
+          "#B0B2A6",
+          "#63645D",
+          "#C7C8BB"
+        ],
+        "placements": [
+          {"x": 294, "floor_offset": 9, "width": 72, "height": 55},
+          {"x": 305, "floor_offset": 6, "width": 14, "height": 10},
+          {"x": 333, "floor_offset": 8, "width": 34, "height": 26},
+          {"x": 477, "floor_offset": 11, "width": 16, "height": 12},
+          {"x": 555, "floor_offset": 11, "width": 66, "height": 50},
+          {"x": 588, "floor_offset": 6, "width": 35, "height": 26},
+          {"x": 643, "floor_offset": 8, "width": 122, "height": 92},
+          {"x": 782, "floor_offset": 6, "width": 20, "height": 15},
+          {"x": 817, "floor_offset": 6, "width": 52, "height": 39},
+          {"x": 882, "floor_offset": 7, "width": 30, "height": 23},
+          {"x": 893, "floor_offset": 11, "width": 44, "height": 33}
+        ]
+      }
+    },
+    "plaza_txh3dzpz8gkg": {
+      "display_name": "淡水缸",
+      "menu_name": "Freshwater Tank",
+      "source": {
+        "url": "https://equarium.app/tank.html?id=txh3dzpz8gkg",
+        "water": "fresh",
+        "substrate": "white",
+        "lighting": "moon"
+      },
+      "background": {
+        "top": "#151A39",
+        "bottom": "#070B1D"
+      },
+      "floor": {
+        "y": 556,
+        "base_color": "#777870",
+        "pebble_shadow": "#4F4F4A",
+        "pebble_colors": [
+          "#A5A69C",
+          "#C4C4BA",
+          "#DFDDD3",
+          "#F3F0E6"
+        ]
+      },
+      "seaweed": {
+        "ribbon_width": "slim",
+        "ribbon_shade": "#20533B",
+        "ribbon_light": "#4D9A58",
+        "secondary_shade": "#2C5534",
+        "secondary_light": "#65944F",
+        "stalk_color": "#366842",
+        "leaf_light": "#538653",
+        "leaf_shade": "#295C3C",
+        "ribbons": [
+          {"x": 429, "height": 143, "lean": -18},
+          {"x": 476, "height": 120, "lean": 19}
+        ],
+        "stems": [
+          {"x": 75, "height": 73, "phase": 4.97},
+          {"x": 106, "height": 68, "phase": 4.54},
+          {"x": 191, "height": 281, "phase": 5.85},
+          {"x": 226, "height": 285, "phase": 4.5},
+          {"x": 275, "height": 278, "phase": 0.02},
+          {"x": 282, "height": 270, "phase": 4.05},
+          {"x": 337, "height": 284, "phase": 0.47},
+          {"x": 386, "height": 73, "phase": 4.99},
+          {"x": 405, "height": 73, "phase": 4.07},
+          {"x": 491, "height": 248, "phase": 1.37},
+          {"x": 563, "height": 201, "phase": 0.92},
+          {"x": 711, "height": 73, "phase": 0.04}
+        ]
+      },
+      "coral": {
+        "base_color": "#994643",
+        "tip_color": "#CE7770",
+        "placements": []
+      },
+      "rocks": {
+        "colors": [
+          "#8F9086",
+          "#B0B2A6",
+          "#63645D",
+          "#C7C8BB"
+        ],
+        "placements": [
+          {"x": 279, "floor_offset": 8, "width": 104, "height": 79},
+          {"x": 378, "floor_offset": 8, "width": 99, "height": 75}
+        ]
+      }
+    },
+    "plaza_txudu9z836du": {
+      "display_name": "东南亚",
+      "menu_name": "Southeast Asia",
+      "source": {
+        "url": "https://equarium.app/tank.html?id=txudu9z836du",
+        "water": "fresh",
+        "substrate": "white",
+        "lighting": "warm"
+      },
+      "background": {
+        "top": "#2D3221",
+        "bottom": "#12140B"
+      },
+      "floor": {
+        "y": 556,
+        "base_color": "#777870",
+        "pebble_shadow": "#4F4F4A",
+        "pebble_colors": [
+          "#A5A69C",
+          "#C4C4BA",
+          "#DFDDD3",
+          "#F3F0E6"
+        ]
+      },
+      "seaweed": {
+        "ribbon_width": "slim",
+        "ribbon_shade": "#20533B",
+        "ribbon_light": "#4D9A58",
+        "secondary_shade": "#2C5534",
+        "secondary_light": "#65944F",
+        "stalk_color": "#366842",
+        "leaf_light": "#538653",
+        "leaf_shade": "#295C3C",
+        "ribbons": [
+          {"x": 103, "height": 285, "lean": 19},
+          {"x": 903, "height": 237, "lean": 19},
+          {"x": 924, "height": 285, "lean": 19},
+          {"x": 958, "height": 237, "lean": -18},
+          {"x": 967, "height": 285, "lean": -18}
+        ],
+        "stems": [
+          {"x": 74, "height": 60, "phase": 5.87},
+          {"x": 918, "height": 249, "phase": 1.39},
+          {"x": 957, "height": 60, "phase": 0.04}
+        ]
+      },
+      "coral": {
+        "base_color": "#994643",
+        "tip_color": "#CE7770",
+        "placements": []
+      },
+      "rocks": {
+        "colors": [
+          "#8F9086",
+          "#B0B2A6",
+          "#63645D",
+          "#C7C8BB"
+        ],
+        "placements": [
+          {"x": 16, "floor_offset": 5, "width": 68, "height": 138},
+          {"x": 31, "floor_offset": 2, "width": 80, "height": 165},
+          {"x": 51, "floor_offset": 2, "width": 80, "height": 165},
+          {"x": 118, "floor_offset": 2, "width": 13, "height": 25},
+          {"x": 147, "floor_offset": 2, "width": 74, "height": 165},
+          {"x": 154, "floor_offset": 2, "width": 80, "height": 165},
+          {"x": 233, "floor_offset": 2, "width": 80, "height": 165},
+          {"x": 268, "floor_offset": 2, "width": 68, "height": 138},
+          {"x": 302, "floor_offset": 2, "width": 25, "height": 80},
+          {"x": 353, "floor_offset": 2, "width": 74, "height": 165},
+          {"x": 487, "floor_offset": 2, "width": 68, "height": 138},
+          {"x": 497, "floor_offset": 2, "width": 80, "height": 165},
+          {"x": 546, "floor_offset": 2, "width": 80, "height": 165},
+          {"x": 648, "floor_offset": 2, "width": 74, "height": 165},
+          {"x": 663, "floor_offset": 2, "width": 62, "height": 161},
+          {"x": 754, "floor_offset": 2, "width": 30, "height": 95},
+          {"x": 814, "floor_offset": 2, "width": 80, "height": 165},
+          {"x": 929, "floor_offset": 2, "width": 80, "height": 165}
+        ]
+      }
+    },
+    "plaza_zmmibjvav4kf": {
+      "display_name": "Tequila Sunrise",
+      "source": {
+        "url": "https://equarium.app/tank.html?id=zmmibjvav4kf",
+        "water": "fresh",
+        "substrate": "gold",
+        "lighting": "warm"
+      },
+      "background": {
+        "top": "#2D3221",
+        "bottom": "#12140B"
+      },
+      "floor": {
+        "y": 556,
+        "base_color": "#5B452B",
+        "pebble_shadow": "#3C2E1C",
+        "pebble_colors": [
+          "#846135",
+          "#AC8750",
+          "#D0A75F",
+          "#C39354"
+        ]
+      },
+      "seaweed": {
+        "ribbon_width": "slim",
+        "ribbon_shade": "#20533B",
+        "ribbon_light": "#4D9A58",
+        "secondary_shade": "#2C5534",
+        "secondary_light": "#65944F",
+        "stalk_color": "#366842",
+        "leaf_light": "#538653",
+        "leaf_shade": "#295C3C",
+        "ribbons": [
+          {"x": 180, "height": 285, "lean": -18},
+          {"x": 283, "height": 272, "lean": 19},
+          {"x": 401, "height": 222, "lean": -18}
+        ],
+        "stems": [
+          {"x": 128, "height": 234, "phase": 4.5},
+          {"x": 135, "height": 174, "phase": 2.7},
+          {"x": 135, "height": 87, "phase": 0.45},
+          {"x": 187, "height": 89, "phase": 2.25},
+          {"x": 239, "height": 211, "phase": 4.95},
+          {"x": 246, "height": 159, "phase": 3.15},
+          {"x": 357, "height": 176, "phase": 5.4},
+          {"x": 357, "height": 133, "phase": 3.6},
+          {"x": 468, "height": 106, "phase": 4.05},
+          {"x": 741, "height": 56, "phase": 0.92},
+          {"x": 800, "height": 95, "phase": 2.27},
+          {"x": 881, "height": 110, "phase": 2.72}
+        ]
+      },
+      "coral": {
+        "base_color": "#994643",
+        "tip_color": "#CE7770",
+        "placements": []
+      },
+      "rocks": {
+        "colors": [
+          "#6D5334",
+          "#876640",
+          "#4C3924",
+          "#987348"
+        ],
+        "placements": [
+          {"x": 149, "floor_offset": 3, "width": 121, "height": 38}
+        ]
+      }
+    },
+    "plaza_3rb2znd6k7g9": {
+      "display_name": "虾缸",
+      "menu_name": "Shrimp Tank",
+      "source": {
+        "url": "https://equarium.app/tank.html?id=3rb2znd6k7g9",
+        "water": "fresh",
+        "substrate": "soil",
+        "lighting": "default"
+      },
+      "background": {
+        "top": "#181F24",
+        "bottom": "#040707"
+      },
+      "floor": {
+        "y": 556,
+        "base_color": "#30231D",
+        "pebble_shadow": "#201713",
+        "pebble_colors": [
+          "#493628",
+          "#614735",
+          "#78604A",
+          "#4E392E"
+        ]
+      },
+      "seaweed": {
+        "ribbon_width": "slim",
+        "ribbon_shade": "#20533B",
+        "ribbon_light": "#4D9A58",
+        "secondary_shade": "#2C5534",
+        "secondary_light": "#65944F",
+        "stalk_color": "#366842",
+        "leaf_light": "#538653",
+        "leaf_shade": "#295C3C",
+        "ribbons": [],
+        "stems": [
+          {"x": 380, "height": 39, "phase": 0.45},
+          {"x": 516, "height": 23, "phase": 0.0}
+        ]
+      },
+      "coral": {
+        "base_color": "#994643",
+        "tip_color": "#CE7770",
+        "placements": []
+      },
+      "rocks": {
+        "colors": [
+          "#3A2A23",
+          "#47342B",
+          "#281D18",
+          "#503A30"
+        ],
+        "placements": []
+      }
+    },
+    "plaza_7a9qtm24mwcv": {
+      "display_name": "1",
+      "menu_name": "1 (7a9q)",
+      "source": {
+        "url": "https://equarium.app/tank.html?id=7a9qtm24mwcv",
+        "water": "fresh",
+        "substrate": "beige",
+        "lighting": "default"
+      },
+      "background": {
+        "top": "#102832",
+        "bottom": "#050E10"
+      },
+      "floor": {
+        "y": 556,
+        "base_color": "#574837",
+        "pebble_shadow": "#393024",
+        "pebble_colors": [
+          "#857157",
+          "#A58E72",
+          "#C0AA89",
+          "#A9997F"
+        ]
+      },
+      "seaweed": {
+        "ribbon_width": "slim",
+        "ribbon_shade": "#20533B",
+        "ribbon_light": "#4D9A58",
+        "secondary_shade": "#2C5534",
+        "secondary_light": "#65944F",
+        "stalk_color": "#366842",
+        "leaf_light": "#538653",
+        "leaf_shade": "#295C3C",
+        "ribbons": [
+          {"x": 356, "height": 37, "lean": -18},
+          {"x": 421, "height": 33, "lean": 19},
+          {"x": 478, "height": 37, "lean": -18},
+          {"x": 516, "height": 37, "lean": -18},
+          {"x": 585, "height": 34, "lean": 19},
+          {"x": 726, "height": 118, "lean": 19},
+          {"x": 774, "height": 140, "lean": -18},
+          {"x": 803, "height": 105, "lean": 19},
+          {"x": 880, "height": 34, "lean": 19},
+          {"x": 924, "height": 37, "lean": -18}
+        ],
+        "stems": [
+          {"x": 127, "height": 26, "phase": 2.76},
+          {"x": 403, "height": 21, "phase": 2.25},
+          {"x": 463, "height": 25, "phase": 1.8},
+          {"x": 491, "height": 201, "phase": 1.37},
+          {"x": 530, "height": 61, "phase": 0.9},
+          {"x": 575, "height": 266, "phase": 0.92},
+          {"x": 622, "height": 249, "phase": 2.27},
+          {"x": 670, "height": 52, "phase": 0.45},
+          {"x": 747, "height": 285, "phase": 0.47},
+          {"x": 797, "height": 285, "phase": 5.85},
+          {"x": 802, "height": 285, "phase": 4.95},
+          {"x": 842, "height": 266, "phase": 4.05}
+        ]
+      },
+      "coral": {
+        "base_color": "#994643",
+        "tip_color": "#CE7770",
+        "placements": []
+      },
+      "rocks": {
+        "colors": [
+          "#685642",
+          "#816B51",
+          "#483C2E",
+          "#91785C"
+        ],
+        "placements": [
+          {"x": 557, "floor_offset": 8, "width": 99, "height": 75},
+          {"x": 650, "floor_offset": 8, "width": 104, "height": 79}
+        ]
+      }
+    },
+    "plaza_x62uupr9eeez": {
+      "display_name": "1",
+      "menu_name": "1 (x62u)",
+      "source": {
+        "url": "https://equarium.app/tank.html?id=x62uupr9eeez",
+        "water": "fresh",
+        "substrate": "river",
+        "lighting": "default"
+      },
+      "background": {
+        "top": "#102832",
+        "bottom": "#050E10"
+      },
+      "floor": {
+        "y": 556,
+        "base_color": "#39362F",
+        "pebble_shadow": "#26241F",
+        "pebble_colors": [
+          "#535042",
+          "#756350",
+          "#806F5B",
+          "#625D50",
+          "#9A866A"
+        ]
+      },
+      "seaweed": {
+        "ribbon_width": "slim",
+        "ribbon_shade": "#20533B",
+        "ribbon_light": "#4D9A58",
+        "secondary_shade": "#2C5534",
+        "secondary_light": "#65944F",
+        "stalk_color": "#366842",
+        "leaf_light": "#538653",
+        "leaf_shade": "#295C3C",
+        "ribbons": [],
+        "stems": []
+      },
+      "coral": {
+        "base_color": "#994643",
+        "tip_color": "#CE7770",
+        "placements": []
+      },
+      "rocks": {
+        "colors": [
+          "#444138",
+          "#545046",
+          "#2F2D27",
+          "#5F5A4E"
+        ],
+        "placements": []
+      }
+    },
+    "plaza_pd4pbgvhzpz9": {
+      "display_name": "测试",
+      "menu_name": "Test Tank (pd4p)",
+      "source": {
+        "url": "https://equarium.app/tank.html?id=pd4pbgvhzpz9",
+        "water": "fresh",
+        "substrate": "gold",
+        "lighting": "default"
+      },
+      "background": {
+        "top": "#102832",
+        "bottom": "#050E10"
+      },
+      "floor": {
+        "y": 556,
+        "base_color": "#5B452B",
+        "pebble_shadow": "#3C2E1C",
+        "pebble_colors": [
+          "#846135",
+          "#AC8750",
+          "#D0A75F",
+          "#C39354"
+        ]
+      },
+      "seaweed": {
+        "ribbon_width": "slim",
+        "ribbon_shade": "#20533B",
+        "ribbon_light": "#4D9A58",
+        "secondary_shade": "#2C5534",
+        "secondary_light": "#65944F",
+        "stalk_color": "#366842",
+        "leaf_light": "#538653",
+        "leaf_shade": "#295C3C",
+        "ribbons": [
+          {"x": 187, "height": 285, "lean": -18},
+          {"x": 213, "height": 285, "lean": -18},
+          {"x": 251, "height": 285, "lean": 19},
+          {"x": 257, "height": 285, "lean": -18},
+          {"x": 333, "height": 285, "lean": 19},
+          {"x": 387, "height": 285, "lean": 19},
+          {"x": 675, "height": 262, "lean": -18},
+          {"x": 684, "height": 285, "lean": -18},
+          {"x": 729, "height": 285, "lean": 19},
+          {"x": 777, "height": 285, "lean": 19}
+        ],
+        "stems": [
+          {"x": 237, "height": 91, "phase": 4.54},
+          {"x": 245, "height": 84, "phase": 4.99},
+          {"x": 301, "height": 64, "phase": 5.89},
+          {"x": 774, "height": 73, "phase": 5.44}
+        ]
+      },
+      "coral": {
+        "base_color": "#994643",
+        "tip_color": "#CE7770",
+        "placements": []
+      },
+      "rocks": {
+        "colors": [
+          "#6D5334",
+          "#876640",
+          "#4C3924",
+          "#987348"
+        ],
+        "placements": [
+          {"x": 85, "floor_offset": 15, "width": 35, "height": 26},
+          {"x": 147, "floor_offset": 13, "width": 19, "height": 14},
+          {"x": 237, "floor_offset": 10, "width": 17, "height": 13},
+          {"x": 251, "floor_offset": 13, "width": 18, "height": 14},
+          {"x": 286, "floor_offset": 8, "width": 35, "height": 27},
+          {"x": 304, "floor_offset": 9, "width": 70, "height": 53},
+          {"x": 328, "floor_offset": 11, "width": 39, "height": 29},
+          {"x": 377, "floor_offset": 15, "width": 20, "height": 15},
+          {"x": 429, "floor_offset": 8, "width": 42, "height": 32},
+          {"x": 493, "floor_offset": 9, "width": 23, "height": 18},
+          {"x": 533, "floor_offset": 12, "width": 22, "height": 16},
+          {"x": 568, "floor_offset": 9, "width": 116, "height": 88},
+          {"x": 589, "floor_offset": 10, "width": 31, "height": 24},
+          {"x": 626, "floor_offset": 12, "width": 22, "height": 17},
+          {"x": 701, "floor_offset": 8, "width": 39, "height": 29},
+          {"x": 714, "floor_offset": 10, "width": 30, "height": 22},
+          {"x": 756, "floor_offset": 10, "width": 34, "height": 26},
+          {"x": 841, "floor_offset": 10, "width": 18, "height": 14}
+        ]
+      }
+    },
+    "plaza_id6uhs7e979e": {
+      "display_name": "Display Case",
+      "source": {
+        "url": "https://equarium.app/tank.html?id=id6uhs7e979e",
+        "water": "fresh",
+        "substrate": "gold",
+        "lighting": "default"
+      },
+      "background": {
+        "top": "#30352A",
+        "bottom": "#141A13"
+      },
+      "floor": {
+        "y": 556,
+        "base_color": "#5B452B",
+        "pebble_shadow": "#3C2E1C",
+        "pebble_colors": [
+          "#846135",
+          "#AC8750",
+          "#D0A75F",
+          "#C39354"
+        ]
+      },
+      "seaweed": {
+        "ribbon_width": "slim",
+        "ribbon_shade": "#20533B",
+        "ribbon_light": "#4D9A58",
+        "secondary_shade": "#2C5534",
+        "secondary_light": "#65944F",
+        "stalk_color": "#366842",
+        "leaf_light": "#538653",
+        "leaf_shade": "#295C3C",
+        "ribbons": [
+          {"x": 851, "height": 140, "lean": -18}
+        ],
+        "stems": [
+          {"x": 172, "height": 285, "phase": 0.92},
+          {"x": 235, "height": 227, "phase": 2.7},
+          {"x": 250, "height": 236, "phase": 3.6},
+          {"x": 352, "height": 285, "phase": 1.8},
+          {"x": 372, "height": 48, "phase": 1.35},
+          {"x": 556, "height": 163, "phase": 3.15},
+          {"x": 606, "height": 285, "phase": 1.82},
+          {"x": 645, "height": 43, "phase": 0.9},
+          {"x": 734, "height": 285, "phase": 1.37},
+          {"x": 837, "height": 173, "phase": 2.25},
+          {"x": 849, "height": 43, "phase": 5.4},
+          {"x": 916, "height": 30, "phase": 0.02}
+        ]
+      },
+      "coral": {
+        "base_color": "#994643",
+        "tip_color": "#CE7770",
+        "placements": []
+      },
+      "rocks": {
+        "colors": [
+          "#6D5334",
+          "#876640",
+          "#4C3924",
+          "#987348"
+        ],
+        "placements": [
+          {"x": 486, "floor_offset": 12, "width": 170, "height": 132},
+          {"x": 680, "floor_offset": 9, "width": 118, "height": 51}
+        ]
+      }
+    },
+    "plaza_4gaii74azm6j": {
+      "display_name": "石礁",
+      "menu_name": "Rock Reef",
+      "source": {
+        "url": "https://equarium.app/tank.html?id=4gaii74azm6j",
+        "water": "fresh",
+        "substrate": "coral",
+        "lighting": "default"
+      },
+      "background": {
+        "top": "#181F24",
+        "bottom": "#040707"
+      },
+      "floor": {
+        "y": 556,
+        "base_color": "#61594F",
+        "pebble_shadow": "#403B34",
+        "pebble_colors": [
+          "#817869",
+          "#A19788",
+          "#C3B7A5",
+          "#B1A18F"
+        ]
+      },
+      "seaweed": {
+        "ribbon_width": "slim",
+        "ribbon_shade": "#20533B",
+        "ribbon_light": "#4D9A58",
+        "secondary_shade": "#2C5534",
+        "secondary_light": "#65944F",
+        "stalk_color": "#366842",
+        "leaf_light": "#538653",
+        "leaf_shade": "#295C3C",
+        "ribbons": [],
+        "stems": []
+      },
+      "coral": {
+        "base_color": "#994643",
+        "tip_color": "#CE7770",
+        "placements": [
+          {"x": 81, "floor_offset": 3, "direction": -1},
+          {"x": 126, "floor_offset": 6, "direction": -1},
+          {"x": 214, "floor_offset": 2, "direction": -1},
+          {"x": 845, "floor_offset": 3, "direction": 1},
+          {"x": 944, "floor_offset": 11, "direction": 1}
+        ]
+      },
+      "rocks": {
+        "colors": [
+          "#746B5F",
+          "#908475",
+          "#514A42",
+          "#A29584"
+        ],
+        "placements": [
+          {"x": 9, "floor_offset": 8, "width": 87, "height": 117},
+          {"x": 20, "floor_offset": 2, "width": 65, "height": 123},
+          {"x": 20, "floor_offset": 7, "width": 65, "height": 98},
+          {"x": 26, "floor_offset": 4, "width": 52, "height": 100},
+          {"x": 31, "floor_offset": 13, "width": 46, "height": 63},
+          {"x": 38, "floor_offset": 10, "width": 65, "height": 88},
+          {"x": 46, "floor_offset": 15, "width": 21, "height": 28},
+          {"x": 114, "floor_offset": 2, "width": 38, "height": 63},
+          {"x": 136, "floor_offset": 2, "width": 65, "height": 88},
+          {"x": 834, "floor_offset": 3, "width": 52, "height": 70},
+          {"x": 867, "floor_offset": 4, "width": 65, "height": 88},
+          {"x": 890, "floor_offset": 2, "width": 52, "height": 105},
+          {"x": 893, "floor_offset": 7, "width": 87, "height": 126},
+          {"x": 930, "floor_offset": 12, "width": 65, "height": 88}
+        ]
+      }
+    },
+    "plaza_h963kw7znwg8": {
+      "display_name": "吉吉缸",
+      "menu_name": "Jiji's Tank",
+      "source": {
+        "url": "https://equarium.app/tank.html?id=h963kw7znwg8",
+        "water": "fresh",
+        "substrate": "beige",
+        "lighting": "default"
+      },
+      "background": {
+        "top": "#102832",
+        "bottom": "#050E10"
+      },
+      "floor": {
+        "y": 556,
+        "base_color": "#574837",
+        "pebble_shadow": "#393024",
+        "pebble_colors": [
+          "#857157",
+          "#A58E72",
+          "#C0AA89",
+          "#A9997F"
+        ]
+      },
+      "seaweed": {
+        "ribbon_width": "slim",
+        "ribbon_shade": "#20533B",
+        "ribbon_light": "#4D9A58",
+        "secondary_shade": "#2C5534",
+        "secondary_light": "#65944F",
+        "stalk_color": "#366842",
+        "leaf_light": "#538653",
+        "leaf_shade": "#295C3C",
+        "ribbons": [
+          {"x": 75, "height": 47, "lean": -18},
+          {"x": 134, "height": 47, "lean": -18},
+          {"x": 216, "height": 44, "lean": 19},
+          {"x": 317, "height": 43, "lean": 19},
+          {"x": 367, "height": 47, "lean": -18},
+          {"x": 472, "height": 107, "lean": 19},
+          {"x": 525, "height": 136, "lean": -18},
+          {"x": 617, "height": 47, "lean": -18},
+          {"x": 694, "height": 46, "lean": -18},
+          {"x": 723, "height": 47, "lean": -18}
+        ],
+        "stems": [
+          {"x": 170, "height": 230, "phase": 4.95},
+          {"x": 232, "height": 285, "phase": 4.05},
+          {"x": 254, "height": 285, "phase": 0.02},
+          {"x": 266, "height": 285, "phase": 3.6},
+          {"x": 291, "height": 281, "phase": 0.47},
+          {"x": 350, "height": 267, "phase": 5.85},
+          {"x": 366, "height": 246, "phase": 4.5},
+          {"x": 405, "height": 201, "phase": 2.72},
+          {"x": 455, "height": 261, "phase": 2.27},
+          {"x": 517, "height": 193, "phase": 0.92},
+          {"x": 548, "height": 252, "phase": 3.62},
+          {"x": 576, "height": 83, "phase": 4.97}
+        ]
+      },
+      "coral": {
+        "base_color": "#994643",
+        "tip_color": "#CE7770",
+        "placements": []
+      },
+      "rocks": {
+        "colors": [
+          "#685642",
+          "#816B51",
+          "#483C2E",
+          "#91785C"
+        ],
+        "placements": [
+          {"x": 203, "floor_offset": 11, "width": 52, "height": 40},
+          {"x": 289, "floor_offset": 7, "width": 19, "height": 15},
+          {"x": 291, "floor_offset": 8, "width": 104, "height": 79},
+          {"x": 334, "floor_offset": 6, "width": 20, "height": 15},
+          {"x": 358, "floor_offset": 13, "width": 21, "height": 16},
+          {"x": 378, "floor_offset": 13, "width": 23, "height": 18},
+          {"x": 391, "floor_offset": 12, "width": 56, "height": 43},
+          {"x": 436, "floor_offset": 12, "width": 55, "height": 42},
+          {"x": 600, "floor_offset": 10, "width": 20, "height": 15},
+          {"x": 617, "floor_offset": 12, "width": 19, "height": 14},
+          {"x": 922, "floor_offset": 15, "width": 18, "height": 14}
+        ]
+      }
+    },
+    "plaza_qv7rmmad6djt": {
+      "display_name": "Moonage Daydream",
+      "source": {
+        "url": "https://equarium.app/tank.html?id=qv7rmmad6djt",
+        "water": "fresh",
+        "substrate": "grey",
+        "lighting": "cool"
+      },
+      "background": {
+        "top": "#123342",
+        "bottom": "#06121A"
+      },
+      "floor": {
+        "y": 556,
+        "base_color": "#3E4140",
+        "pebble_shadow": "#292B2A",
+        "pebble_colors": [
+          "#666966",
+          "#858785",
+          "#9B9D98",
+          "#747770"
+        ]
+      },
+      "seaweed": {
+        "ribbon_width": "slim",
+        "ribbon_shade": "#20533B",
+        "ribbon_light": "#4D9A58",
+        "secondary_shade": "#2C5534",
+        "secondary_light": "#65944F",
+        "stalk_color": "#366842",
+        "leaf_light": "#538653",
+        "leaf_shade": "#295C3C",
+        "ribbons": [],
+        "stems": [
+          {"x": 954, "height": 183, "phase": 1.8}
+        ]
+      },
+      "coral": {
+        "base_color": "#994643",
+        "tip_color": "#CE7770",
+        "placements": []
+      },
+      "rocks": {
+        "colors": [
+          "#4A4E4D",
+          "#5C605F",
+          "#333635",
+          "#686D6B"
+        ],
+        "placements": [
+          {"x": 315, "floor_offset": 2, "width": 53, "height": 83},
+          {"x": 493, "floor_offset": 4, "width": 23, "height": 40},
+          {"x": 577, "floor_offset": 3, "width": 13, "height": 22},
+          {"x": 775, "floor_offset": 14, "width": 131, "height": 121}
+        ]
+      }
+    },
+    "plaza_4cm4dh7eh66d": {
+      "display_name": "chyx",
+      "source": {
+        "url": "https://equarium.app/tank.html?id=4cm4dh7eh66d",
+        "water": "fresh",
+        "substrate": "pebble",
+        "lighting": "default"
+      },
+      "background": {
+        "top": "#312D22",
+        "bottom": "#17130D"
+      },
+      "floor": {
+        "y": 556,
+        "base_color": "#3F4140",
+        "pebble_shadow": "#2A2B2A",
+        "pebble_colors": [
+          "#83887A",
+          "#66675F",
+          "#A18C74",
+          "#AAA294",
+          "#63534B"
+        ]
+      },
+      "seaweed": {
+        "ribbon_width": "slim",
+        "ribbon_shade": "#20533B",
+        "ribbon_light": "#4D9A58",
+        "secondary_shade": "#2C5534",
+        "secondary_light": "#65944F",
+        "stalk_color": "#366842",
+        "leaf_light": "#538653",
+        "leaf_shade": "#295C3C",
+        "ribbons": [
+          {"x": 321, "height": 285, "lean": -18},
+          {"x": 419, "height": 274, "lean": 19},
+          {"x": 717, "height": 285, "lean": 19},
+          {"x": 771, "height": 285, "lean": -18},
+          {"x": 788, "height": 285, "lean": 19},
+          {"x": 850, "height": 285, "lean": 19},
+          {"x": 854, "height": 285, "lean": 19},
+          {"x": 906, "height": 285, "lean": -18},
+          {"x": 920, "height": 285, "lean": -18},
+          {"x": 923, "height": 285, "lean": -18}
+        ],
+        "stems": [
+          {"x": 632, "height": 64, "phase": 4.54},
+          {"x": 662, "height": 64, "phase": 4.09}
+        ]
+      },
+      "coral": {
+        "base_color": "#994643",
+        "tip_color": "#CE7770",
+        "placements": []
+      },
+      "rocks": {
+        "colors": [
+          "#4C4E4D",
+          "#5D605F",
+          "#343635",
+          "#696D6B"
+        ],
+        "placements": [
+          {"x": 78, "floor_offset": 11, "width": 13, "height": 9},
+          {"x": 109, "floor_offset": 9, "width": 24, "height": 18},
+          {"x": 125, "floor_offset": 10, "width": 22, "height": 17},
+          {"x": 233, "floor_offset": 13, "width": 19, "height": 15},
+          {"x": 293, "floor_offset": 6, "width": 24, "height": 18},
+          {"x": 302, "floor_offset": 9, "width": 116, "height": 88},
+          {"x": 304, "floor_offset": 9, "width": 39, "height": 30},
+          {"x": 383, "floor_offset": 15, "width": 15, "height": 11},
+          {"x": 432, "floor_offset": 14, "width": 19, "height": 14},
+          {"x": 465, "floor_offset": 11, "width": 20, "height": 15},
+          {"x": 525, "floor_offset": 11, "width": 14, "height": 11},
+          {"x": 582, "floor_offset": 11, "width": 30, "height": 23},
+          {"x": 612, "floor_offset": 9, "width": 70, "height": 53},
+          {"x": 713, "floor_offset": 7, "width": 21, "height": 16},
+          {"x": 754, "floor_offset": 8, "width": 36, "height": 28},
+          {"x": 767, "floor_offset": 14, "width": 21, "height": 16},
+          {"x": 850, "floor_offset": 13, "width": 45, "height": 34},
+          {"x": 902, "floor_offset": 14, "width": 37, "height": 28}
+        ]
+      }
+    },
+    "plaza_cxr5myt9uxk2": {
+      "display_name": "Tank1",
+      "source": {
+        "url": "https://equarium.app/tank.html?id=cxr5myt9uxk2",
+        "water": "fresh",
+        "substrate": "river",
+        "lighting": "default"
+      },
+      "background": {
+        "top": "#102832",
+        "bottom": "#050E10"
+      },
+      "floor": {
+        "y": 556,
+        "base_color": "#39362F",
+        "pebble_shadow": "#26241F",
+        "pebble_colors": [
+          "#535042",
+          "#756350",
+          "#806F5B",
+          "#625D50",
+          "#9A866A"
+        ]
+      },
+      "seaweed": {
+        "ribbon_width": "slim",
+        "ribbon_shade": "#20533B",
+        "ribbon_light": "#4D9A58",
+        "secondary_shade": "#2C5534",
+        "secondary_light": "#65944F",
+        "stalk_color": "#366842",
+        "leaf_light": "#538653",
+        "leaf_shade": "#295C3C",
+        "ribbons": [],
+        "stems": [
+          {"x": 110, "height": 285, "phase": 4.05},
+          {"x": 148, "height": 278, "phase": 5.85},
+          {"x": 168, "height": 285, "phase": 4.95},
+          {"x": 300, "height": 266, "phase": 0.47},
+          {"x": 437, "height": 81, "phase": 5.87},
+          {"x": 476, "height": 285, "phase": 1.37},
+          {"x": 491, "height": 285, "phase": 3.7},
+          {"x": 523, "height": 269, "phase": 3.62},
+          {"x": 571, "height": 269, "phase": 2.27},
+          {"x": 609, "height": 267, "phase": 1.82},
+          {"x": 662, "height": 256, "phase": 2.72},
+          {"x": 773, "height": 285, "phase": 4.15}
+        ]
+      },
+      "coral": {
+        "base_color": "#994643",
+        "tip_color": "#CE7770",
+        "placements": []
+      },
+      "rocks": {
+        "colors": [
+          "#444138",
+          "#545046",
+          "#2F2D27",
+          "#5F5A4E"
+        ],
+        "placements": [
+          {"x": 123, "floor_offset": 10, "width": 47, "height": 36},
+          {"x": 173, "floor_offset": 13, "width": 16, "height": 12},
+          {"x": 179, "floor_offset": 14, "width": 17, "height": 13},
+          {"x": 261, "floor_offset": 8, "width": 151, "height": 114},
+          {"x": 332, "floor_offset": 10, "width": 50, "height": 38},
+          {"x": 354, "floor_offset": 10, "width": 40, "height": 30},
+          {"x": 380, "floor_offset": 13, "width": 26, "height": 20},
+          {"x": 409, "floor_offset": 11, "width": 17, "height": 13},
+          {"x": 530, "floor_offset": 10, "width": 104, "height": 79}
+        ]
+      }
+    },
+    "plaza_kqyus3rzedpr": {
+      "display_name": "aquariums",
+      "source": {
+        "url": "https://equarium.app/tank.html?id=kqyus3rzedpr",
+        "water": "fresh",
+        "substrate": "white",
+        "lighting": "default"
+      },
+      "background": {
+        "top": "#102832",
+        "bottom": "#050E10"
+      },
+      "floor": {
+        "y": 556,
+        "base_color": "#777870",
+        "pebble_shadow": "#4F4F4A",
+        "pebble_colors": [
+          "#A5A69C",
+          "#C4C4BA",
+          "#DFDDD3",
+          "#F3F0E6"
+        ]
+      },
+      "seaweed": {
+        "ribbon_width": "slim",
+        "ribbon_shade": "#20533B",
+        "ribbon_light": "#4D9A58",
+        "secondary_shade": "#2C5534",
+        "secondary_light": "#65944F",
+        "stalk_color": "#366842",
+        "leaf_light": "#538653",
+        "leaf_shade": "#295C3C",
+        "ribbons": [
+          {"x": 114, "height": 285, "lean": -18},
+          {"x": 202, "height": 285, "lean": 19},
+          {"x": 202, "height": 285, "lean": -18},
+          {"x": 245, "height": 285, "lean": 19},
+          {"x": 252, "height": 285, "lean": -18},
+          {"x": 896, "height": 285, "lean": 19},
+          {"x": 900, "height": 285, "lean": 19},
+          {"x": 909, "height": 285, "lean": -18},
+          {"x": 934, "height": 285, "lean": -18}
+        ],
+        "stems": [
+          {"x": 197, "height": 56, "phase": 0.51},
+          {"x": 211, "height": 59, "phase": 2.33},
+          {"x": 306, "height": 56, "phase": 5.85},
+          {"x": 322, "height": 56, "phase": 3.23},
+          {"x": 387, "height": 58, "phase": 3.25},
+          {"x": 431, "height": 57, "phase": 0.47},
+          {"x": 472, "height": 55, "phase": 4.15},
+          {"x": 600, "height": 59, "phase": 5.03},
+          {"x": 675, "height": 122, "phase": 0.0},
+          {"x": 683, "height": 66, "phase": 0.9},
+          {"x": 752, "height": 65, "phase": 0.45},
+          {"x": 849, "height": 57, "phase": 0.94}
+        ]
+      },
+      "coral": {
+        "base_color": "#994643",
+        "tip_color": "#CE7770",
+        "placements": []
+      },
+      "rocks": {
+        "colors": [
+          "#8F9086",
+          "#B0B2A6",
+          "#63645D",
+          "#C7C8BB"
+        ],
+        "placements": [
+          {"x": 266, "floor_offset": 9, "width": 72, "height": 55}
+        ]
+      }
+    },
+    "plaza_rncsv8szg4q3": {
+      "display_name": "Temp Mail",
+      "source": {
+        "url": "https://equarium.app/tank.html?id=rncsv8szg4q3",
+        "water": "fresh",
+        "substrate": "white",
+        "lighting": "default"
+      },
+      "background": {
+        "top": "#102832",
+        "bottom": "#050E10"
+      },
+      "floor": {
+        "y": 556,
+        "base_color": "#777870",
+        "pebble_shadow": "#4F4F4A",
+        "pebble_colors": [
+          "#A5A69C",
+          "#C4C4BA",
+          "#DFDDD3",
+          "#F3F0E6"
+        ]
+      },
+      "seaweed": {
+        "ribbon_width": "slim",
+        "ribbon_shade": "#20533B",
+        "ribbon_light": "#4D9A58",
+        "secondary_shade": "#2C5534",
+        "secondary_light": "#65944F",
+        "stalk_color": "#366842",
+        "leaf_light": "#538653",
+        "leaf_shade": "#295C3C",
+        "ribbons": [
+          {"x": 109, "height": 285, "lean": 19},
+          {"x": 134, "height": 285, "lean": -18},
+          {"x": 235, "height": 285, "lean": -18},
+          {"x": 243, "height": 285, "lean": 19},
+          {"x": 320, "height": 37, "lean": -18},
+          {"x": 776, "height": 285, "lean": 19},
+          {"x": 833, "height": 285, "lean": -18},
+          {"x": 871, "height": 37, "lean": -18},
+          {"x": 894, "height": 285, "lean": 19},
+          {"x": 935, "height": 285, "lean": -18}
+        ],
+        "stems": []
+      },
+      "coral": {
+        "base_color": "#994643",
+        "tip_color": "#CE7770",
+        "placements": []
+      },
+      "rocks": {
+        "colors": [
+          "#8F9086",
+          "#B0B2A6",
+          "#63645D",
+          "#C7C8BB"
+        ],
+        "placements": [
+          {"x": 237, "floor_offset": 9, "width": 72, "height": 55},
+          {"x": 280, "floor_offset": 7, "width": 17, "height": 13},
+          {"x": 288, "floor_offset": 6, "width": 19, "height": 14},
+          {"x": 354, "floor_offset": 9, "width": 41, "height": 31},
+          {"x": 427, "floor_offset": 7, "width": 71, "height": 54},
+          {"x": 456, "floor_offset": 7, "width": 72, "height": 55},
+          {"x": 465, "floor_offset": 13, "width": 27, "height": 20},
+          {"x": 484, "floor_offset": 13, "width": 20, "height": 15},
+          {"x": 593, "floor_offset": 8, "width": 122, "height": 92},
+          {"x": 739, "floor_offset": 15, "width": 29, "height": 22},
+          {"x": 812, "floor_offset": 11, "width": 44, "height": 33}
+        ]
+      }
+    },
+    "plaza_at4sjuknmvwc": {
+      "display_name": "lfkdsk",
+      "source": {
+        "url": "https://equarium.app/tank.html?id=at4sjuknmvwc",
+        "water": "fresh",
+        "substrate": "beige",
+        "lighting": "default"
+      },
+      "background": {
+        "top": "#102832",
+        "bottom": "#050E10"
+      },
+      "floor": {
+        "y": 556,
+        "base_color": "#574837",
+        "pebble_shadow": "#393024",
+        "pebble_colors": [
+          "#857157",
+          "#A58E72",
+          "#C0AA89",
+          "#A9997F"
+        ]
+      },
+      "seaweed": {
+        "ribbon_width": "slim",
+        "ribbon_shade": "#20533B",
+        "ribbon_light": "#4D9A58",
+        "secondary_shade": "#2C5534",
+        "secondary_light": "#65944F",
+        "stalk_color": "#366842",
+        "leaf_light": "#538653",
+        "leaf_shade": "#295C3C",
+        "ribbons": [
+          {"x": 127, "height": 285, "lean": -18},
+          {"x": 213, "height": 36, "lean": -18},
+          {"x": 243, "height": 285, "lean": 19},
+          {"x": 428, "height": 37, "lean": 19},
+          {"x": 443, "height": 37, "lean": 19},
+          {"x": 534, "height": 37, "lean": 19},
+          {"x": 602, "height": 36, "lean": 19},
+          {"x": 710, "height": 36, "lean": -18},
+          {"x": 809, "height": 36, "lean": -18},
+          {"x": 854, "height": 37, "lean": -18}
+        ],
+        "stems": []
+      },
+      "coral": {
+        "base_color": "#994643",
+        "tip_color": "#CE7770",
+        "placements": []
+      },
+      "rocks": {
+        "colors": [
+          "#685642",
+          "#816B51",
+          "#483C2E",
+          "#91785C"
+        ],
+        "placements": [
+          {"x": 92, "floor_offset": 7, "width": 21, "height": 16},
+          {"x": 95, "floor_offset": 9, "width": 72, "height": 54},
+          {"x": 131, "floor_offset": 7, "width": 28, "height": 21},
+          {"x": 143, "floor_offset": 11, "width": 44, "height": 33},
+          {"x": 163, "floor_offset": 12, "width": 32, "height": 25},
+          {"x": 287, "floor_offset": 8, "width": 122, "height": 92},
+          {"x": 329, "floor_offset": 13, "width": 67, "height": 51},
+          {"x": 667, "floor_offset": 10, "width": 72, "height": 55},
+          {"x": 682, "floor_offset": 12, "width": 45, "height": 34},
+          {"x": 810, "floor_offset": 9, "width": 15, "height": 11},
+          {"x": 830, "floor_offset": 14, "width": 20, "height": 15}
+        ]
+      }
+    },
+    "plaza_tvnkb7ntuz5g": {
+      "display_name": "测试",
+      "menu_name": "Test Tank (tvnk)",
+      "source": {
+        "url": "https://equarium.app/tank.html?id=tvnkb7ntuz5g",
+        "water": "fresh",
+        "substrate": "river",
+        "lighting": "default"
+      },
+      "background": {
+        "top": "#102832",
+        "bottom": "#050E10"
+      },
+      "floor": {
+        "y": 556,
+        "base_color": "#39362F",
+        "pebble_shadow": "#26241F",
+        "pebble_colors": [
+          "#535042",
+          "#756350",
+          "#806F5B",
+          "#625D50",
+          "#9A866A"
+        ]
+      },
+      "seaweed": {
+        "ribbon_width": "slim",
+        "ribbon_shade": "#20533B",
+        "ribbon_light": "#4D9A58",
+        "secondary_shade": "#2C5534",
+        "secondary_light": "#65944F",
+        "stalk_color": "#366842",
+        "leaf_light": "#538653",
+        "leaf_shade": "#295C3C",
+        "ribbons": [
+          {"x": 147, "height": 31, "lean": 19},
+          {"x": 285, "height": 31, "lean": -18},
+          {"x": 331, "height": 31, "lean": 19},
+          {"x": 369, "height": 31, "lean": -18},
+          {"x": 416, "height": 285, "lean": -18},
+          {"x": 441, "height": 285, "lean": -18},
+          {"x": 486, "height": 285, "lean": 19},
+          {"x": 545, "height": 285, "lean": 19},
+          {"x": 653, "height": 31, "lean": 19},
+          {"x": 868, "height": 31, "lean": 19}
+        ],
+        "stems": [
+          {"x": 113, "height": 285, "phase": 4.6},
+          {"x": 384, "height": 285, "phase": 3.7},
+          {"x": 406, "height": 19, "phase": 2.7},
+          {"x": 478, "height": 24, "phase": 2.25},
+          {"x": 562, "height": 285, "phase": 4.15},
+          {"x": 570, "height": 285, "phase": 1.37},
+          {"x": 759, "height": 54, "phase": 1.8},
+          {"x": 783, "height": 284, "phase": 3.62},
+          {"x": 824, "height": 32, "phase": 4.07},
+          {"x": 873, "height": 56, "phase": 0.9},
+          {"x": 893, "height": 285, "phase": 1.82},
+          {"x": 914, "height": 285, "phase": 2.72}
+        ]
+      },
+      "coral": {
+        "base_color": "#994643",
+        "tip_color": "#CE7770",
+        "placements": []
+      },
+      "rocks": {
+        "colors": [
+          "#444138",
+          "#545046",
+          "#2F2D27",
+          "#5F5A4E"
+        ],
+        "placements": [
+          {"x": 487, "floor_offset": 10, "width": 104, "height": 79},
+          {"x": 622, "floor_offset": 8, "width": 151, "height": 114}
+        ]
+      }
+    },
+    "plaza_t6c4mbqiyihj": {
+      "display_name": "Jellyfish",
+      "source": {
+        "url": "https://equarium.app/tank.html?id=t6c4mbqiyihj",
+        "water": "fresh",
+        "substrate": "coral",
+        "lighting": "violet"
+      },
+      "background": {
+        "top": "#2D2040",
+        "bottom": "#100C1C"
+      },
+      "floor": {
+        "y": 556,
+        "base_color": "#61594F",
+        "pebble_shadow": "#403B34",
+        "pebble_colors": [
+          "#817869",
+          "#A19788",
+          "#C3B7A5",
+          "#B1A18F"
+        ]
+      },
+      "seaweed": {
+        "ribbon_width": "slim",
+        "ribbon_shade": "#20533B",
+        "ribbon_light": "#4D9A58",
+        "secondary_shade": "#2C5534",
+        "secondary_light": "#65944F",
+        "stalk_color": "#366842",
+        "leaf_light": "#538653",
+        "leaf_shade": "#295C3C",
+        "ribbons": [],
+        "stems": []
+      },
+      "coral": {
+        "base_color": "#994643",
+        "tip_color": "#CE7770",
+        "placements": []
+      },
+      "rocks": {
+        "colors": [
+          "#746B5F",
+          "#908475",
+          "#514A42",
+          "#A29584"
+        ],
+        "placements": []
+      }
+    },
+    "plaza_jak2jchkukh9": {
+      "display_name": "1",
+      "menu_name": "1 (jak2)",
+      "source": {
+        "url": "https://equarium.app/tank.html?id=jak2jchkukh9",
+        "water": "fresh",
+        "substrate": "aragonite",
+        "lighting": "default"
+      },
+      "background": {
+        "top": "#102832",
+        "bottom": "#050E10"
+      },
+      "floor": {
+        "y": 556,
+        "base_color": "#6E6354",
+        "pebble_shadow": "#494137",
+        "pebble_colors": [
+          "#9D8C76",
+          "#BBAB96",
+          "#D9C8B0",
+          "#E7D7C1"
+        ]
+      },
+      "seaweed": {
+        "ribbon_width": "slim",
+        "ribbon_shade": "#20533B",
+        "ribbon_light": "#4D9A58",
+        "secondary_shade": "#2C5534",
+        "secondary_light": "#65944F",
+        "stalk_color": "#366842",
+        "leaf_light": "#538653",
+        "leaf_shade": "#295C3C",
+        "ribbons": [],
+        "stems": []
+      },
+      "coral": {
+        "base_color": "#994643",
+        "tip_color": "#CE7770",
+        "placements": [
+          {"x": 218, "floor_offset": 5, "direction": 1},
+          {"x": 247, "floor_offset": 10, "direction": 1},
+          {"x": 365, "floor_offset": 9, "direction": -1},
+          {"x": 403, "floor_offset": 8, "direction": 1},
+          {"x": 476, "floor_offset": 9, "direction": -1},
+          {"x": 520, "floor_offset": 8, "direction": -1},
+          {"x": 680, "floor_offset": 5, "direction": 1},
+          {"x": 720, "floor_offset": 8, "direction": 1},
+          {"x": 780, "floor_offset": 6, "direction": -1},
+          {"x": 806, "floor_offset": 6, "direction": 1},
+          {"x": 865, "floor_offset": 7, "direction": -1},
+          {"x": 898, "floor_offset": 7, "direction": -1}
+        ]
+      },
+      "rocks": {
+        "colors": [
+          "#847765",
+          "#A3937C",
+          "#5B5246",
+          "#B8A58C"
+        ],
+        "placements": [
+          {"x": 134, "floor_offset": 6, "width": 30, "height": 23},
+          {"x": 225, "floor_offset": 5, "width": 80, "height": 61},
+          {"x": 290, "floor_offset": 8, "width": 145, "height": 110},
+          {"x": 323, "floor_offset": 12, "width": 21, "height": 16},
+          {"x": 388, "floor_offset": 8, "width": 67, "height": 77},
+          {"x": 445, "floor_offset": 9, "width": 101, "height": 77},
+          {"x": 460, "floor_offset": 12, "width": 31, "height": 23},
+          {"x": 477, "floor_offset": 8, "width": 69, "height": 52},
+          {"x": 582, "floor_offset": 6, "width": 17, "height": 13},
+          {"x": 648, "floor_offset": 4, "width": 31, "height": 24},
+          {"x": 658, "floor_offset": 9, "width": 30, "height": 23},
+          {"x": 715, "floor_offset": 8, "width": 56, "height": 43},
+          {"x": 731, "floor_offset": 6, "width": 104, "height": 79},
+          {"x": 745, "floor_offset": 10, "width": 27, "height": 20},
+          {"x": 751, "floor_offset": 8, "width": 51, "height": 39},
+          {"x": 781, "floor_offset": 6, "width": 53, "height": 59},
+          {"x": 854, "floor_offset": 7, "width": 52, "height": 39},
+          {"x": 911, "floor_offset": 10, "width": 16, "height": 12}
+        ]
+      }
+    },
+    "plaza_7vr6yibx4i8u": {
+      "display_name": "溪流 · 小物",
+      "menu_name": "Stream and Small Creatures",
+      "source": {
+        "url": "https://equarium.app/tank.html?id=7vr6yibx4i8u",
+        "water": "fresh",
+        "substrate": "black",
+        "lighting": "default"
+      },
+      "background": {
+        "top": "#312D22",
+        "bottom": "#17130D"
+      },
+      "floor": {
+        "y": 556,
+        "base_color": "#151617",
+        "pebble_shadow": "#0E0F0F",
+        "pebble_colors": [
+          "#23272A",
+          "#353A3C",
+          "#404243",
+          "#282B2E"
+        ]
+      },
+      "seaweed": {
+        "ribbon_width": "slim",
+        "ribbon_shade": "#20533B",
+        "ribbon_light": "#4D9A58",
+        "secondary_shade": "#2C5534",
+        "secondary_light": "#65944F",
+        "stalk_color": "#366842",
+        "leaf_light": "#538653",
+        "leaf_shade": "#295C3C",
+        "ribbons": [
+          {"x": 130, "height": 285, "lean": -18},
+          {"x": 199, "height": 285, "lean": 19},
+          {"x": 287, "height": 285, "lean": -18},
+          {"x": 394, "height": 285, "lean": 19},
+          {"x": 478, "height": 285, "lean": 19},
+          {"x": 565, "height": 285, "lean": -18},
+          {"x": 663, "height": 285, "lean": 19},
+          {"x": 757, "height": 285, "lean": -18},
+          {"x": 870, "height": 285, "lean": 19},
+          {"x": 903, "height": 273, "lean": -18}
+        ],
+        "stems": [
+          {"x": 119, "height": 140, "phase": 5.42},
+          {"x": 141, "height": 105, "phase": 0.94},
+          {"x": 183, "height": 166, "phase": 3.15},
+          {"x": 348, "height": 175, "phase": 5.87},
+          {"x": 433, "height": 175, "phase": 3.6},
+          {"x": 485, "height": 90, "phase": 1.84},
+          {"x": 534, "height": 153, "phase": 5.01},
+          {"x": 610, "height": 139, "phase": 5.46},
+          {"x": 731, "height": 144, "phase": 0.49},
+          {"x": 763, "height": 97, "phase": 2.29},
+          {"x": 814, "height": 122, "phase": 4.05},
+          {"x": 893, "height": 171, "phase": 0.04}
+        ]
+      },
+      "coral": {
+        "base_color": "#994643",
+        "tip_color": "#CE7770",
+        "placements": []
+      },
+      "rocks": {
+        "colors": [
+          "#191A1C",
+          "#1F2122",
+          "#111213",
+          "#232526"
+        ],
+        "placements": [
+          {"x": 142, "floor_offset": 5, "width": 60, "height": 63},
+          {"x": 213, "floor_offset": 14, "width": 18, "height": 19},
+          {"x": 217, "floor_offset": 13, "width": 15, "height": 16},
+          {"x": 285, "floor_offset": 7, "width": 96, "height": 100},
+          {"x": 686, "floor_offset": 13, "width": 13, "height": 12},
+          {"x": 768, "floor_offset": 13, "width": 16, "height": 17},
+          {"x": 771, "floor_offset": 13, "width": 14, "height": 14},
+          {"x": 776, "floor_offset": 8, "width": 71, "height": 74}
+        ]
+      }
+    },
+    "plaza_btr8s8quxvm3": {
+      "display_name": "猪兔同笼",
+      "menu_name": "Pig and Rabbit Together",
+      "source": {
+        "url": "https://equarium.app/tank.html?id=btr8s8quxvm3",
+        "water": "fresh",
+        "substrate": "coral",
+        "lighting": "default"
+      },
+      "background": {
+        "top": "#102832",
+        "bottom": "#050E10"
+      },
+      "floor": {
+        "y": 556,
+        "base_color": "#61594F",
+        "pebble_shadow": "#403B34",
+        "pebble_colors": [
+          "#817869",
+          "#A19788",
+          "#C3B7A5",
+          "#B1A18F"
+        ]
+      },
+      "seaweed": {
+        "ribbon_width": "slim",
+        "ribbon_shade": "#20533B",
+        "ribbon_light": "#4D9A58",
+        "secondary_shade": "#2C5534",
+        "secondary_light": "#65944F",
+        "stalk_color": "#366842",
+        "leaf_light": "#538653",
+        "leaf_shade": "#295C3C",
+        "ribbons": [],
+        "stems": []
+      },
+      "coral": {
+        "base_color": "#994643",
+        "tip_color": "#CE7770",
+        "placements": [
+          {"x": 218, "floor_offset": 5, "direction": 1},
+          {"x": 308, "floor_offset": 7, "direction": 1},
+          {"x": 387, "floor_offset": 9, "direction": -1},
+          {"x": 434, "floor_offset": 7, "direction": -1},
+          {"x": 476, "floor_offset": 9, "direction": -1},
+          {"x": 518, "floor_offset": 8, "direction": -1},
+          {"x": 521, "floor_offset": 8, "direction": 1},
+          {"x": 669, "floor_offset": 6, "direction": -1},
+          {"x": 680, "floor_offset": 5, "direction": 1},
+          {"x": 743, "floor_offset": 7, "direction": 1},
+          {"x": 812, "floor_offset": 7, "direction": -1},
+          {"x": 865, "floor_offset": 7, "direction": -1}
+        ]
+      },
+      "rocks": {
+        "colors": [
+          "#746B5F",
+          "#908475",
+          "#514A42",
+          "#A29584"
+        ],
+        "placements": [
+          {"x": 132, "floor_offset": 9, "width": 23, "height": 17},
+          {"x": 153, "floor_offset": 10, "width": 23, "height": 17},
+          {"x": 198, "floor_offset": 11, "width": 27, "height": 21},
+          {"x": 290, "floor_offset": 8, "width": 145, "height": 110},
+          {"x": 290, "floor_offset": 13, "width": 21, "height": 16},
+          {"x": 303, "floor_offset": 6, "width": 73, "height": 78},
+          {"x": 309, "floor_offset": 7, "width": 69, "height": 74},
+          {"x": 369, "floor_offset": 5, "width": 70, "height": 53},
+          {"x": 378, "floor_offset": 10, "width": 81, "height": 62},
+          {"x": 464, "floor_offset": 8, "width": 101, "height": 77},
+          {"x": 548, "floor_offset": 5, "width": 26, "height": 20},
+          {"x": 610, "floor_offset": 5, "width": 29, "height": 22},
+          {"x": 645, "floor_offset": 6, "width": 67, "height": 51},
+          {"x": 731, "floor_offset": 6, "width": 104, "height": 79},
+          {"x": 745, "floor_offset": 7, "width": 44, "height": 49},
+          {"x": 863, "floor_offset": 7, "width": 60, "height": 46},
+          {"x": 914, "floor_offset": 8, "width": 30, "height": 23},
+          {"x": 930, "floor_offset": 8, "width": 17, "height": 13}
+        ]
+      }
+    },
+    "plaza_jw3iukj94vt7": {
+      "display_name": "hi",
+      "source": {
+        "url": "https://equarium.app/tank.html?id=jw3iukj94vt7",
+        "water": "fresh",
+        "substrate": "river",
+        "lighting": "default"
+      },
+      "background": {
+        "top": "#102832",
+        "bottom": "#050E10"
+      },
+      "floor": {
+        "y": 556,
+        "base_color": "#39362F",
+        "pebble_shadow": "#26241F",
+        "pebble_colors": [
+          "#535042",
+          "#756350",
+          "#806F5B",
+          "#625D50",
+          "#9A866A"
+        ]
+      },
+      "seaweed": {
+        "ribbon_width": "slim",
+        "ribbon_shade": "#20533B",
+        "ribbon_light": "#4D9A58",
+        "secondary_shade": "#2C5534",
+        "secondary_light": "#65944F",
+        "stalk_color": "#366842",
+        "leaf_light": "#538653",
+        "leaf_shade": "#295C3C",
+        "ribbons": [],
+        "stems": []
+      },
+      "coral": {
+        "base_color": "#994643",
+        "tip_color": "#CE7770",
+        "placements": []
+      },
+      "rocks": {
+        "colors": [
+          "#444138",
+          "#545046",
+          "#2F2D27",
+          "#5F5A4E"
+        ],
+        "placements": []
+      }
+    },
+    "plaza_bja5k4fseyrh": {
+      "display_name": "joway",
+      "source": {
+        "url": "https://equarium.app/tank.html?id=bja5k4fseyrh",
+        "water": "fresh",
+        "substrate": "river",
+        "lighting": "default"
+      },
+      "background": {
+        "top": "#102832",
+        "bottom": "#050E10"
+      },
+      "floor": {
+        "y": 556,
+        "base_color": "#39362F",
+        "pebble_shadow": "#26241F",
+        "pebble_colors": [
+          "#535042",
+          "#756350",
+          "#806F5B",
+          "#625D50",
+          "#9A866A"
+        ]
+      },
+      "seaweed": {
+        "ribbon_width": "slim",
+        "ribbon_shade": "#20533B",
+        "ribbon_light": "#4D9A58",
+        "secondary_shade": "#2C5534",
+        "secondary_light": "#65944F",
+        "stalk_color": "#366842",
+        "leaf_light": "#538653",
+        "leaf_shade": "#295C3C",
+        "ribbons": [],
+        "stems": [
+          {"x": 79, "height": 285, "phase": 5.4},
+          {"x": 108, "height": 273, "phase": 0.02},
+          {"x": 149, "height": 285, "phase": 4.5},
+          {"x": 171, "height": 285, "phase": 4.05},
+          {"x": 234, "height": 285, "phase": 0.47},
+          {"x": 267, "height": 285, "phase": 5.85},
+          {"x": 367, "height": 103, "phase": 0.04},
+          {"x": 468, "height": 285, "phase": 1.37},
+          {"x": 513, "height": 285, "phase": 2.72},
+          {"x": 529, "height": 273, "phase": 4.07},
+          {"x": 610, "height": 263, "phase": 2.27},
+          {"x": 653, "height": 49, "phase": 5.89}
+        ]
+      },
+      "coral": {
+        "base_color": "#994643",
+        "tip_color": "#CE7770",
+        "placements": []
+      },
+      "rocks": {
+        "colors": [
+          "#444138",
+          "#545046",
+          "#2F2D27",
+          "#5F5A4E"
+        ],
+        "placements": [
+          {"x": 145, "floor_offset": 11, "width": 51, "height": 39},
+          {"x": 221, "floor_offset": 10, "width": 55, "height": 42},
+          {"x": 277, "floor_offset": 8, "width": 151, "height": 114},
+          {"x": 316, "floor_offset": 12, "width": 17, "height": 13},
+          {"x": 388, "floor_offset": 14, "width": 17, "height": 13},
+          {"x": 420, "floor_offset": 13, "width": 19, "height": 15},
+          {"x": 485, "floor_offset": 11, "width": 45, "height": 34},
+          {"x": 503, "floor_offset": 10, "width": 104, "height": 79},
+          {"x": 506, "floor_offset": 13, "width": 18, "height": 14}
+        ]
+      }
+    },
+    "plaza_6bhwzaa2nrnq": {
+      "display_name": "🦀 蟹箱",
+      "menu_name": "Crab Box",
+      "source": {
+        "url": "https://equarium.app/tank.html?id=6bhwzaa2nrnq",
+        "water": "fresh",
+        "substrate": "river",
+        "lighting": "default"
+      },
+      "background": {
+        "top": "#102832",
+        "bottom": "#050E10"
+      },
+      "floor": {
+        "y": 556,
+        "base_color": "#39362F",
+        "pebble_shadow": "#26241F",
+        "pebble_colors": [
+          "#535042",
+          "#756350",
+          "#806F5B",
+          "#625D50",
+          "#9A866A"
+        ]
+      },
+      "seaweed": {
+        "ribbon_width": "slim",
+        "ribbon_shade": "#20533B",
+        "ribbon_light": "#4D9A58",
+        "secondary_shade": "#2C5534",
+        "secondary_light": "#65944F",
+        "stalk_color": "#366842",
+        "leaf_light": "#538653",
+        "leaf_shade": "#295C3C",
+        "ribbons": [],
+        "stems": [
+          {"x": 115, "height": 77, "phase": 0.0},
+          {"x": 479, "height": 116, "phase": 2.25},
+          {"x": 479, "height": 116, "phase": 2.7},
+          {"x": 481, "height": 58, "phase": 3.15}
+        ]
+      },
+      "coral": {
+        "base_color": "#994643",
+        "tip_color": "#CE7770",
+        "placements": []
+      },
+      "rocks": {
+        "colors": [
+          "#444138",
+          "#545046",
+          "#2F2D27",
+          "#5F5A4E"
+        ],
+        "placements": [
+          {"x": 95, "floor_offset": 9, "width": 87, "height": 66},
+          {"x": 216, "floor_offset": 7, "width": 45, "height": 34},
+          {"x": 321, "floor_offset": 8, "width": 54, "height": 41},
+          {"x": 345, "floor_offset": 8, "width": 58, "height": 56},
+          {"x": 425, "floor_offset": 4, "width": 70, "height": 53},
+          {"x": 467, "floor_offset": 14, "width": 46, "height": 60},
+          {"x": 673, "floor_offset": 5, "width": 87, "height": 66},
+          {"x": 859, "floor_offset": 5, "width": 70, "height": 53}
+        ]
+      }
+    },
+    "plaza_fc9rz7xcenr3": {
+      "display_name": "蟹",
+      "menu_name": "Crab",
+      "source": {
+        "url": "https://equarium.app/tank.html?id=fc9rz7xcenr3",
+        "water": "fresh",
+        "substrate": "white",
+        "lighting": "default"
+      },
+      "background": {
+        "top": "#181F24",
+        "bottom": "#040707"
+      },
+      "floor": {
+        "y": 556,
+        "base_color": "#777870",
+        "pebble_shadow": "#4F4F4A",
+        "pebble_colors": [
+          "#A5A69C",
+          "#C4C4BA",
+          "#DFDDD3",
+          "#F3F0E6"
+        ]
+      },
+      "seaweed": {
+        "ribbon_width": "slim",
+        "ribbon_shade": "#20533B",
+        "ribbon_light": "#4D9A58",
+        "secondary_shade": "#2C5534",
+        "secondary_light": "#65944F",
+        "stalk_color": "#366842",
+        "leaf_light": "#538653",
+        "leaf_shade": "#295C3C",
+        "ribbons": [],
+        "stems": []
+      },
+      "coral": {
+        "base_color": "#994643",
+        "tip_color": "#CE7770",
+        "placements": []
+      },
+      "rocks": {
+        "colors": [
+          "#8F9086",
+          "#B0B2A6",
+          "#63645D",
+          "#C7C8BB"
+        ],
+        "placements": [
+          {"x": 34, "floor_offset": 11, "width": 78, "height": 165},
+          {"x": 59, "floor_offset": 7, "width": 86, "height": 165},
+          {"x": 92, "floor_offset": 2, "width": 86, "height": 165},
+          {"x": 136, "floor_offset": 11, "width": 55, "height": 156},
+          {"x": 138, "floor_offset": 12, "width": 37, "height": 103},
+          {"x": 172, "floor_offset": 6, "width": 55, "height": 156},
+          {"x": 208, "floor_offset": 2, "width": 76, "height": 165},
+          {"x": 215, "floor_offset": 10, "width": 31, "height": 88},
+          {"x": 224, "floor_offset": 2, "width": 78, "height": 165},
+          {"x": 276, "floor_offset": 6, "width": 41, "height": 114},
+          {"x": 312, "floor_offset": 2, "width": 31, "height": 88},
+          {"x": 337, "floor_offset": 2, "width": 78, "height": 165},
+          {"x": 342, "floor_offset": 5, "width": 31, "height": 88},
+          {"x": 378, "floor_offset": 2, "width": 31, "height": 88},
+          {"x": 422, "floor_offset": 2, "width": 78, "height": 165},
+          {"x": 495, "floor_offset": 2, "width": 78, "height": 165},
+          {"x": 649, "floor_offset": 2, "width": 78, "height": 165},
+          {"x": 740, "floor_offset": 2, "width": 78, "height": 165}
+        ]
+      }
+    },
+    "plaza_py65w9ykfeg3": {
+      "display_name": "Nature Therapy",
+      "source": {
+        "url": "https://equarium.app/tank.html?id=py65w9ykfeg3",
+        "water": "fresh",
+        "substrate": "pebble",
+        "lighting": "default"
+      },
+      "background": {
+        "top": "#2C2B33",
+        "bottom": "#14141A"
+      },
+      "floor": {
+        "y": 556,
+        "base_color": "#3F4140",
+        "pebble_shadow": "#2A2B2A",
+        "pebble_colors": [
+          "#83887A",
+          "#66675F",
+          "#A18C74",
+          "#AAA294",
+          "#63534B"
+        ]
+      },
+      "seaweed": {
+        "ribbon_width": "slim",
+        "ribbon_shade": "#20533B",
+        "ribbon_light": "#4D9A58",
+        "secondary_shade": "#2C5534",
+        "secondary_light": "#65944F",
+        "stalk_color": "#366842",
+        "leaf_light": "#538653",
+        "leaf_shade": "#295C3C",
+        "ribbons": [
+          {"x": 111, "height": 285, "lean": -18},
+          {"x": 123, "height": 285, "lean": -18},
+          {"x": 161, "height": 285, "lean": 19},
+          {"x": 237, "height": 33, "lean": -18},
+          {"x": 660, "height": 31, "lean": -18},
+          {"x": 751, "height": 31, "lean": -18},
+          {"x": 815, "height": 32, "lean": 19},
+          {"x": 842, "height": 285, "lean": 19},
+          {"x": 910, "height": 285, "lean": 19},
+          {"x": 924, "height": 285, "lean": -18}
+        ],
+        "stems": [
+          {"x": 186, "height": 77, "phase": 3.23},
+          {"x": 242, "height": 98, "phase": 1.43},
+          {"x": 271, "height": 41, "phase": 4.58},
+          {"x": 317, "height": 113, "phase": 0.53},
+          {"x": 363, "height": 36, "phase": 5.03},
+          {"x": 381, "height": 88, "phase": 0.98},
+          {"x": 434, "height": 88, "phase": 2.78},
+          {"x": 629, "height": 98, "phase": 3.68},
+          {"x": 704, "height": 77, "phase": 2.33},
+          {"x": 739, "height": 39, "phase": 5.48},
+          {"x": 746, "height": 103, "phase": 1.88},
+          {"x": 852, "height": 82, "phase": 4.13}
+        ]
+      },
+      "coral": {
+        "base_color": "#994643",
+        "tip_color": "#CE7770",
+        "placements": []
+      },
+      "rocks": {
+        "colors": [
+          "#4C4E4D",
+          "#5D605F",
+          "#343635",
+          "#696D6B"
+        ],
+        "placements": [
+          {"x": 137, "floor_offset": 5, "width": 27, "height": 39},
+          {"x": 177, "floor_offset": 8, "width": 38, "height": 55},
+          {"x": 211, "floor_offset": 15, "width": 13, "height": 17},
+          {"x": 241, "floor_offset": 5, "width": 60, "height": 86},
+          {"x": 318, "floor_offset": 6, "width": 62, "height": 90},
+          {"x": 343, "floor_offset": 8, "width": 41, "height": 59},
+          {"x": 389, "floor_offset": 4, "width": 35, "height": 51},
+          {"x": 439, "floor_offset": 13, "width": 13, "height": 17},
+          {"x": 466, "floor_offset": 12, "width": 13, "height": 14},
+          {"x": 482, "floor_offset": 12, "width": 13, "height": 16},
+          {"x": 547, "floor_offset": 11, "width": 13, "height": 17},
+          {"x": 578, "floor_offset": 11, "width": 13, "height": 18},
+          {"x": 663, "floor_offset": 7, "width": 24, "height": 35},
+          {"x": 716, "floor_offset": 4, "width": 46, "height": 66},
+          {"x": 736, "floor_offset": 5, "width": 43, "height": 63},
+          {"x": 789, "floor_offset": 7, "width": 35, "height": 51},
+          {"x": 827, "floor_offset": 3, "width": 22, "height": 31},
+          {"x": 872, "floor_offset": 10, "width": 17, "height": 24}
+        ]
+      }
+    },
+    "plaza_3hfa47687v4w": {
+      "display_name": "🦐 虾箱",
+      "menu_name": "Shrimp Box",
+      "source": {
+        "url": "https://equarium.app/tank.html?id=3hfa47687v4w",
+        "water": "fresh",
+        "substrate": "black",
+        "lighting": "default"
+      },
+      "background": {
+        "top": "#102832",
+        "bottom": "#050E10"
+      },
+      "floor": {
+        "y": 556,
+        "base_color": "#151617",
+        "pebble_shadow": "#0E0F0F",
+        "pebble_colors": [
+          "#23272A",
+          "#353A3C",
+          "#404243",
+          "#282B2E"
+        ]
+      },
+      "seaweed": {
+        "ribbon_width": "slim",
+        "ribbon_shade": "#20533B",
+        "ribbon_light": "#4D9A58",
+        "secondary_shade": "#2C5534",
+        "secondary_light": "#65944F",
+        "stalk_color": "#366842",
+        "leaf_light": "#538653",
+        "leaf_shade": "#295C3C",
+        "ribbons": [
+          {"x": 85, "height": 31, "lean": 19},
+          {"x": 156, "height": 31, "lean": -18},
+          {"x": 194, "height": 29, "lean": -18},
+          {"x": 238, "height": 31, "lean": -18},
+          {"x": 244, "height": 31, "lean": 19},
+          {"x": 317, "height": 31, "lean": 19},
+          {"x": 371, "height": 31, "lean": 19},
+          {"x": 599, "height": 31, "lean": -18},
+          {"x": 832, "height": 29, "lean": -18},
+          {"x": 893, "height": 31, "lean": 19}
+        ],
+        "stems": [
+          {"x": 260, "height": 285, "phase": 2.35},
+          {"x": 398, "height": 240, "phase": 5.85},
+          {"x": 408, "height": 285, "phase": 4.5},
+          {"x": 514, "height": 259, "phase": 0.47},
+          {"x": 520, "height": 254, "phase": 4.05},
+          {"x": 577, "height": 285, "phase": 3.25},
+          {"x": 705, "height": 132, "phase": 5.42},
+          {"x": 735, "height": 115, "phase": 4.97},
+          {"x": 814, "height": 285, "phase": 2.72},
+          {"x": 868, "height": 285, "phase": 0.92},
+          {"x": 896, "height": 285, "phase": 3.62},
+          {"x": 925, "height": 285, "phase": 1.37}
+        ]
+      },
+      "coral": {
+        "base_color": "#994643",
+        "tip_color": "#CE7770",
+        "placements": []
+      },
+      "rocks": {
+        "colors": [
+          "#191A1C",
+          "#1F2122",
+          "#111213",
+          "#232526"
+        ],
+        "placements": [
+          {"x": 395, "floor_offset": 10, "width": 104, "height": 79},
+          {"x": 594, "floor_offset": 8, "width": 151, "height": 114}
+        ]
+      }
+    }
+  }
+}

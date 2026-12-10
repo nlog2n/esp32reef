@@ -2,157 +2,133 @@
 
 English | [简体中文](README_CN.md)
 
-A clock for the **Espressif ESP32-P4-Function-EV-Board** (with the 7-inch 1024×600 HMI sub-board).
+An ESP-IDF clock and aquarium for the Espressif ESP32-P4-Function-EV-Board with the 7-inch 1024×600 HMI sub-board.
 
-- Four clock faces, swipe left/right to switch (choice is remembered): Flip
-  (Gluqlo-style animated digits), Digital, Classic (analog) and Diver (analog,
-  luminous markers, 60-minute bezel, date window).
-- Wi-Fi 6 through the on-board ESP32-C6 (ESP-Hosted), SNTP time sync.
-- Long-press the clock for Settings: Wi-Fi scan/connect with an on-screen
-  keyboard, saved networks; Display (brightness 5-100%, night auto-dim
-  22:00-07:00 capped at 10%, clock face); Time zone (12 fixed-offset zones,
-  default UTC+8, no daylight saving).
+- Four LVGL clock views—Flip, Digital, Classic, and Diver—plus an animated [Aquarium](AQUARIUM.md).
+- Wi-Fi 6 through the onboard ESP32-C6, ESP-Hosted, and SNTP.
+- Touch Settings with Aquarium, Clock, Wi-Fi, Time zone, and Brightness. Aquarium settings include a searchable fish catalog, a named roster of 1–12 fish (four by default), and tank previews with the selected profile’s scenery.
+- Long-press to open Settings. Open either app from the bottom-right button on its settings page. In the aquarium, drag to change the view and watch free-roaming fish turn at a side wall or swim out and re-enter from the opposite side.
 
+Clock and aquarium artwork use scene-oriented rendering; standard LVGL widgets are used for controls, text, and Settings. See [ARCHITECTURE.md](ARCHITECTURE.md) for the rendering and ownership details.
 
-## 1. Hardware
+For implementation details, see [ARCHITECTURE.md](ARCHITECTURE.md). For aquarium behavior and JSON configuration, see [AQUARIUM.md](AQUARIUM.md).
 
-| Item | Value |
+## Hardware
+
+| Item | Specification |
 | --- | --- |
-| Board | ESP32-P4-Function-EV-Board V1.6 (chip rev v3.1) |
-| Screen | ESP32-P4-HMI-SubBoard V1.2, 7" 1024×600, EK79007 + GT911 touch |
-| Wiring | FPC cable **plus two jumpers**: sub-board `RST_LCD` → J1 `GPIO27`, `PWM` → J1 `GPIO26`. Without them the screen stays black. |
-| Power | Single USB-C cable, see [1.1](#11-single-cable-power) |
-| Wi-Fi | On-board ESP32-C6 via ESP-Hosted (SDIO) |
-| Firmware | Plain single app, built and flashed with `idf.py` |
-| UI framework | LVGL 9 |
-| ESP-IDF | v6.1.1 |
+| Main board | ESP32-P4-Function-EV-Board V1.6, chip revision v3.1 |
+| HMI sub-board | ESP32-P4-HMI-SubBoard V1.2 |
+| Panel | 7-inch EK79007, 1024×600 |
+| Touch controller | GT911 |
+| Coprocessor Wi-Fi | Onboard ESP32-C6 through ESP-Hosted over SDIO |
+| UI | LVGL 9 |
+| Firmware framework | ESP-IDF 6.1.1 |
 
-### 1.1 Single-cable power
+### Required panel wiring
 
-By default the board and the screen each use their own USB cable. The
-[user guide](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32p4/esp32-p4-function-ev-board/user_guide.html#hardware-setup)
-recommends a separate cable for the sub-board, but allows powering it from the
-main board's 5 V pins instead. This works here (verified on V1.6 + sub-board V1.2).
+The FPC cable carries display and touch data. The sub-board reset and PWM signals are not carried by that cable and must be jumpered to the main board:
 
-Four jumper wires from the sub-board **J6** header to the main board **J1** header:
-
-| Sub-board J6 | Main board J1 | Purpose |
+| Sub-board | Main board J1 | Purpose |
 | --- | --- | --- |
-| `5V` | `5V` (pin 2 or 4, bottom two rows) | Power |
-| `GND` | any `GND` (e.g. pin 6, third row from the bottom) | Ground |
-| `RST_LCD` | `GPIO27` | Panel reset |
+| `RST_LCD` | `GPIO27` | LCD reset |
 | `PWM` | `GPIO26` | Backlight PWM |
 
-The other J6 pins (`UP/DN`, `SHLR`, `INT_TP`, `RST_TP`) stay unconnected. The
-FPC cable carries data only, not power.
+Without both jumpers, initialization may succeed while the panel remains blank or the backlight floats.
 
-Steps: power off, remove the USB cable from the sub-board, wire as above, make
-sure 5 V/GND are not swapped or on 3V3, then connect one USB-C cable to the
-main board.
+### Single-cable power
 
-Notes:
-- Use a good data-capable cable. Prefer a 5 V/2 A (or better) charger on any
-  of the board's USB-C ports; a computer USB port may not supply enough current
-  for the backlight.
-- If the backlight flickers, the board resets or touch misbehaves, the supply
-  is too weak: switch to a stronger charger or go back to two cables.
-- The guide gives no current figure for the screen, and does not say whether
-  the J1 5 V pins are input or output. Check the
-  [sub-board schematic](https://dl.espressif.com/dl/schematics/esp32-p4-function-ev-board-lcd-subboard-schematics.pdf)
-  if in doubt.
+The sub-board J6 header can also be powered from main-board J1. This configuration is verified on V1.6 + V1.2 hardware:
 
+| Sub-board J6 | Main board J1 |
+| --- | --- |
+| `5V` | `5V` pin 2 or 4 |
+| `GND` | Any `GND`, for example pin 6 |
+| `RST_LCD` | `GPIO27` |
+| `PWM` | `GPIO26` |
 
-## 2. Development notes
+Do not swap 5V and GND or connect 5V to 3V3. Use a data-capable USB cable and a 5V/2A-or-better supply. A weak supply can cause screen flicker, reset loops, or touch problems.
 
-### 2.1 Choosing a BSP
+## Development setup
 
-The official BSP from the ESP Component Registry is
-`espressif/esp32_p4_function_ev_board` (v5.2.3, requires ESP-IDF ≥ 5.4). It includes:
+1. Install ESP-IDF 6.1.1 or a compatible 5.4+ toolchain.
+2. Run the official `espressif/esp32_p4_function_ev_board:display` BSP example first to verify the board, panel, and touch wiring.
+3. Configure the project for the ESP32-P4 target.
+4. Use `idf.py menuconfig` if build-time Wi-Fi credentials or a custom NTP server are desired.
 
-- Display: `ek79007` (1024×600), `ili9881c` (800×1280), `lt8912b` (HDMI)
-- Touch: GT911
-- Audio, SD card, USB, camera
-
-The BSP has no Wi-Fi: the P4 has no on-chip radio, Wi-Fi 6 comes from the
-external ESP32-C6 and needs `esp_hosted` separately.
-
-### 2.2 Verify the hardware: run the official BSP example first
+Example:
 
 ```sh
-idf.py create-project-from-example "espressif/esp32_p4_function_ev_board:display"
+source ~/.espressif/tools/activate_idf_v6.1.1.sh
 idf.py set-target esp32p4
-idf.py build flash monitor
+idf.py menuconfig
+idf.py build
 ```
 
-This confirms the toolchain, BSP and board work before touching app code.
+The project uses 16 MB flash and a 2 MiB factory app partition defined in [partitions.csv](partitions.csv). The partition layout keeps the original NVS, PHY, and factory app offsets. For an existing build configured with `SINGLE_APP_LARGE`, select the custom partition table in `idf.py menuconfig` before building.
 
-### 2.3 Screen wiring
+### Recommended hardware test sequence
 
-`RST_LCD` and `PWM` on the ESP32-P4-HMI-SubBoard (LCD adapter) are brought out
-to pin headers and **must be jumpered to the main board**:
+1. Flash the official board display example and confirm the EK79007 and GT911 initialization.
+2. Verify the LCD reset and PWM jumpers.
+3. Flash this project and confirm a clock face is visible.
+4. Long-press the clock and open **Wi-Fi**.
+5. Connect to a network or enter credentials on the on-screen keyboard.
+6. Confirm the synchronized time replaces the network-status text.
+7. Swipe left through the clock views and aquarium.
+8. Drag in any direction in the aquarium to test camera orbit and tap water/fish to test feeding and inspection.
 
-- `RST_LCD` → main board J1 `GPIO27` (panel reset)
-- `PWM` → main board J1 `GPIO26` (backlight PWM)
+## Build and flash
 
-Without them the panel is never reset and the backlight PWM floats, so
-everything initializes successfully but nothing is displayed. After wiring,
-the red/green/blue/white test pattern cycles normally.
-
-### 2.4 Wi-Fi and SNTP
-
-`net/wifi_service.c` uses the standard `esp_wifi` / `esp_netif` APIs (scan,
-connect, store up to 16 networks in NVS, auto-reconnect, SNTP):
-
-- Add the dependency `espressif/esp_wifi_remote`, which pulls in `esp_hosted`.
-  Default SDIO pins match the Function EV Board (CLK18 CMD19 D0–D3 14–17, reset GPIO54).
-- Until time is synced, the clock page shows a status line at the bottom:
-  Connecting / Synchronizing / a hint to long-press for Settings.
-
-### 2.5 Settings UI
-
-Built with LVGL (`settings/settings_ui.c`):
-
-- **Long-press** the clock to open Settings; the menu has Wi-Fi, Display and Time zone.
-- **Wi-Fi page:** scan list (signal strength, Saved / Connected / Open / Password
-  required), Refresh, tap a network to connect.
-- **Password page:** password-mode text box + on-screen keyboard, 8–63 characters
-  or 64 hex digits, cleared when leaving the page.
-- **Brightness:** 5%–100% slider, written to NVS on release or Back, kept across reboots.
-
-### 2.6 Other tweaks
-
-- The firmware exceeds the default 1 MB partition, so it uses 16 MB flash with the
-  `SINGLE_APP_LARGE` partition table (app partition 0x177000).
-- LVGL fonts Montserrat 20/24/28/32 are enabled; the default size 14 is too
-  small at 1024×600.
-
-
-## 3. Build and flash
-
-Requires ESP-IDF v6.1.1 (v5.4+ should work).
+Connect the board through its UART USB-C port, not only the HMI sub-board port.
 
 ```sh
-source ~/.espressif/tools/activate_idf_v6.1.1.sh   # adjust to your install path
-idf.py set-target esp32p4
-idf.py menuconfig          # optional: esp32 clock -> initial Wi-Fi SSID/password
 idf.py -p <PORT> flash monitor
 ```
 
-Wi-Fi can also be chosen on the device (long-press → Wi-Fi).
+macOS commonly exposes the UART port as `/dev/cu.usbmodemXXXX`. If flashing cannot start, hold BOOT, press RESET, then release BOOT. Exit the serial monitor with `Ctrl+]` before a second flash attempt.
 
-- Use the board's **UART** USB-C port. On macOS the serial port looks like `/dev/cu.usbmodemXXXX`.
-- If it won't connect: hold BOOT, press RESET, then release BOOT.
-- `monitor` holds the serial port and blocks flashing; press `Ctrl+]` to exit first.
-- Boards ≤ V1.4 (chip revision < v3.0) need `CONFIG_ESP32P4_SELECTS_REV_LESS_V3=y`
-  in `sdkconfig.defaults`.
-- This port is verified on a V1.6 board.
+Boards earlier than V1.5/chip revision v3.0 may require:
 
+```text
+CONFIG_ESP32P4_SELECTS_REV_LESS_V3=y
+```
 
-## 4. Known limitations and next steps
+in `sdkconfig.defaults`.
 
-- Time zones are fixed offsets only (12 zones, no daylight saving).
-- The firmware is about 1.3 MB and the app partition has about 10% free; enlarge
-  the partition before adding features.
-- The build shows LVGL deprecation warnings (`lv_list`, `lv_obj_add_flag`, etc.); they don't affect function.
-- `sdkconfig` may contain the Wi-Fi password set in menuconfig; it is in `.gitignore`. Do not commit it.
-- Works with the HMI sub-board for Function EV Board V1.2/1.3, tested on a V1.6 main board.
+Wi-Fi can be configured at build time under **ESP32 clock** or interactively by long-pressing a clock/aquarium and opening **Wi-Fi**.
+
+## Record the device screen
+
+Connect the ESP32-P4 USB Serial/JTAG port and close any serial monitor using it. From the ESP-IDF Python environment, run:
+
+```sh
+python tools/record_screen.py /dev/cu.usbmodem2101 capture.avi --seconds 15
+```
+
+Replace the device path if needed. The recorder requests 512×300 JPEG frames while it runs and writes a Motion JPEG AVI file. A ring marks recent touchscreen input in the recording. Press Ctrl+C to save the clip early.
+
+For the next quality test, try `--fps 15` at 512×300 and compare a higher firmware JPEG quality setting with the current value of 78. Check motion smoothness and color around fish outlines, text, and water gradients.
+
+## Project layout
+
+```text
+main/
+  main.c                 application startup and page navigation
+  clock/                 clock preferences, views, and flip-face renderer
+  aquarium/              aquarium simulation and renderer
+  net/                   Wi-Fi profiles and ESP-Hosted service
+  settings/              brightness, Settings UI, and shared screen/time constants
+config/                  aquarium JSON source data
+build/                   generated ESP-IDF build output
+```
+
+The aquarium JSON files are compiled by [main/aquarium/generate_config.py](main/aquarium/generate_config.py). Rebuild after editing a catalog or tank profile.
+
+## Known limitations
+
+- Time zones use fixed offsets; daylight saving is not implemented.
+- LVGL may emit deprecation warnings for older list/object APIs.
+- `sdkconfig` can contain menuconfig Wi-Fi credentials and must not be committed.
+- Aquarium profiles and catalog entries require a firmware rebuild and flash.
+- The build currently leaves limited free app-partition space; enlarge the partition before substantial new features.

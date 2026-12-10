@@ -4,12 +4,11 @@
 
 适用于 **乐鑫 ESP32-P4-Function-EV-Board**(配 7 英寸 1024×600 HMI 子板)的时钟。
 
-- 四种表盘,左右滑动切换(会记住选择):Flip(Gluqlo 风格翻页数字)、Digital、
-  Classic(指针)、Diver(指针,夜光刻度、60 分钟外圈、日期窗)。
+- 左右滑动可在 Flip、Digital、Classic、Diver 和[水族箱](AQUARIUM.md)之间切换，系统会记住上次使用的表盘。长按进入设置；在水族箱内任意方向拖动可调整视角，在设置中可选择时钟或水族箱应用。
 - 通过板载 ESP32-C6(ESP-Hosted)使用 Wi-Fi 6,SNTP 校时。
-- 长按时钟进入设置:Wi-Fi 扫描/连接(屏幕键盘)、已保存网络;显示(亮度 5–100%,
-  22:00–07:00 夜间自动调暗且不超过 10%,表盘选择);时区(12 个固定偏移时区,
-  默认 UTC+8,无夏令时)。
+- 长按时钟或水族箱进入设置，可打开 Aquarium、Clock、Wi-Fi、Time zone 和 Brightness。水族箱支持按名称或学名搜索鱼种、预览并为鱼命名，确认后保存 1–12 条鱼（默认 4 条）。
+
+实现与模块说明见 [ARCHITECTURE.md](ARCHITECTURE.md),水族箱与配置说明见 [AQUARIUM.md](AQUARIUM.md)。
 
 
 ## 1. 硬件
@@ -98,7 +97,10 @@ ESP32-P4-HMI-SubBoard(LCD 转接板)上的 `RST_LCD` 和 `PWM` 信号引到排�
 
 用 LVGL 实现(`settings/settings_ui.c`):
 
-- **长按**时钟进入设置;菜单含 Wi-Fi、Display 与 Time zone。
+- **长按**时钟或水族箱进入设置。Clock 页可选择四种表盘，Clock 和 Aquarium 页右下角各有打开应用的按钮。
+- **鱼种目录（Fish catalog）**：左侧搜索并选择鱼种，右侧查看预览、输入名字并添加。点 **Next** 查看或移除已选鱼，点 **Confirm** 保存名单。保留的鱼继续使用原有生长和喂食记录。
+- **鱼缸配置（Tank profiles）**：预览所选配置的水草、岩石、珊瑚和底砂，以及玻璃边框、水面和光线。选择后立即应用并保存。
+- **Make fish hungry** 清零当天的喂食计数，鱼的体型保持原样。巡游鱼可在侧壁转弯，也可游出画面后从另一侧沿原方向进入。
 - **Wi-Fi 页:** 扫描列表(信号强度、Saved / Connected / Open / Password required)、
   Refresh、点击网络连接。
 - **密码页:** 密码模式输入框 + 屏幕键盘,8–63 位或 64 位十六进制,离开页面即清空。
@@ -106,7 +108,7 @@ ESP32-P4-HMI-SubBoard(LCD 转接板)上的 `RST_LCD` 和 `PWM` 信号引到排�
 
 ### 2.6 其他调整
 
-- 固件超过默认 1 MB 分区,改为 16 MB 闪存 + `SINGLE_APP_LARGE` 分区表(应用分区 0x177000)。
+- 固件使用 16 MB 闪存与 [partitions.csv](partitions.csv) 中的 2 MiB factory 应用分区。NVS、PHY 和 factory 应用的偏移保持不变。
 - 启用 LVGL 字体 Montserrat 20/24/28/32,默认 14 号字在 1024×600 上太小。
 
 
@@ -134,7 +136,6 @@ Wi-Fi 也可以在设备上选择(长按 → Wi-Fi)。
 ## 4. 已知限制与后续
 
 - 时区只支持固定偏移(12 个时区,无夏令时)。
-- 固件约 1.3 MB,应用分区剩余约 10%,继续加功能前需放大分区。
 - 编译有 LVGL 弃用警告(`lv_list`、`lv_obj_add_flag` 等),不影响功能。
 - `sdkconfig` 可能包含 menuconfig 设置的 Wi-Fi 密码,已加入 `.gitignore`,不要提交。
 - 适用于 Function EV Board V1.2/1.3 的 HMI 子板,在 V1.6 主板上实测可用。
