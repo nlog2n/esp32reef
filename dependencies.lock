@@ -437,6 +437,6 @@ dependencies:
 direct_dependencies:
 - espressif/esp32_p4_function_ev_board
 - espressif/esp_wifi_remote
-manifest_hash: 53a5c1fb8c4d9e4050396503e720fac046b9f6ff8908a96e8282326639c26e60
+manifest_hash: 6bef5e922841c918feb3320ed625335822ca154453b803e0d6e09b55e9c70110
 target: esp32p4
 version: 3.0.0

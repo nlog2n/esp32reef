@@ -1,4 +1,4 @@
-menu "ESP32 clock"
+menu "ESP32 Reef"
     config ESP32CLOCK_WIFI_SSID
         string "Wi-Fi SSID"
         default ""

@@ -788,7 +788,7 @@ void settings_ui_create(lv_obj_t *screen)
     lv_obj_add_event_cb(ui.dim_switch, dim_toggled, LV_EVENT_VALUE_CHANGED, NULL);
 
     ui.clock = make_page(ui.root);
-    static const char *const face_names[CLOCK_FACE_COUNT] = {"Flip", "Digital", "Classic", "Diver"};
+    static const char *const face_names[CLOCK_FACE_COUNT] = {"Digital", "Classic", "Diver"};
     for (int i = 0; i < CLOCK_FACE_COUNT; ++i) {
         ui.face_buttons[i] = make_button(ui.clock, face_names[i], 480, 68, NULL);
         lv_obj_add_event_cb(ui.face_buttons[i], face_clicked, LV_EVENT_CLICKED, (void *)(uintptr_t)i);

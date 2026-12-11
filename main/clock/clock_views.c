@@ -1,4 +1,4 @@
-/* Clock views for the 1024x600 panel: Flip (Gluqlo), Digital, Classic and Diver.
+/* Clock views for the 1024x600 panel: Digital, Classic and Diver.
  * Swipe left/right (handled by main) steps through them. All calls run in the
  * LVGL task with the display lock held. */
 #include "clock_views.h"
@@ -10,13 +10,11 @@
 #include "esp_heap_caps.h"
 #include "esp_log.h"
 #include "esp_timer.h"
-#include "flip_face.h"
+#include "digit_masks.h"
 
 #define CX (APP_SCREEN_W / 2)
 #define CY (APP_SCREEN_H / 2)
 #define DIAL_R 272
-#define FLIP_W 448
-#define FLIP_H 224
 #define DIGITAL_W 360
 #define DIGITAL_H 152
 #define SCALE_2X 512
@@ -36,12 +34,11 @@ typedef struct {
 static lv_obj_t *s_roots[CLOCK_FACE_COUNT];
 static lv_obj_t *s_dots[CLOCK_FACE_COUNT];
 static lv_obj_t *s_dots_box;
-static lv_obj_t *s_flip_canvas, *s_digital_canvas, *s_digital_date;
-static uint16_t *s_flip_pixels, *s_digital_pixels;
-static flip_face_t s_flip;
-static uint64_t s_flip_frame_ms, s_dots_until_ms;
+static lv_obj_t *s_digital_canvas, *s_digital_date;
+static uint16_t *s_digital_pixels;
+static uint64_t s_dots_until_ms;
 static analog_t s_classic, s_diver;
-static int s_face = CLOCK_FACE_FLIP;
+static int s_face = CLOCK_FACE_DIGITAL;
 static int32_t s_key = -1;
 static bool s_ready;
 
@@ -196,15 +193,6 @@ static void update_analog(analog_t *d, const struct tm *t, bool diver)
     }
 }
 
-static void draw_flip(void)
-{
-    for (int y = 0; y < FLIP_H; ++y) {
-        uint16_t *row = s_flip_pixels + y * FLIP_W;
-        for (int x = 0; x < FLIP_W; ++x) row[x] = rgb565_gray(flip_face_pixel(&s_flip, s_flip_frame_ms, x, y));
-    }
-    lv_obj_invalidate(s_flip_canvas);
-}
-
 static void fill_square(int x0, int y0, int size, uint16_t color)
 {
     for (int y = y0; y < y0 + size; ++y)
@@ -219,7 +207,7 @@ static void draw_digital(const struct tm *t)
     for (int i = 0; i < 4; ++i) {
         for (int y = 0; y < DIGITAL_H; ++y) {
             uint16_t *row = s_digital_pixels + y * DIGITAL_W + slot_x[i];
-            for (int x = 0; x < 80; ++x) row[x] = rgb565_gray(flip_face_digit_alpha(digits[i], x, y));
+            for (int x = 0; x < 80; ++x) row[x] = rgb565_gray(digit_masks[digits[i]][y * 80 + x]);
         }
     }
     uint16_t white = rgb565_gray(235);
@@ -258,20 +246,15 @@ static void show_face(int face)
     }
     s_face = face;
     s_key = -1;
-    if (face == CLOCK_FACE_FLIP) memset(&s_flip, 0, sizeof(s_flip)); /* no animation from stale digits */
 }
 
 bool clock_views_create(lv_obj_t *screen)
 {
-    s_flip_pixels = heap_caps_calloc(FLIP_W * FLIP_H, sizeof(uint16_t), MALLOC_CAP_SPIRAM | MALLOC_CAP_8BIT);
     s_digital_pixels = heap_caps_calloc(DIGITAL_W * DIGITAL_H, sizeof(uint16_t), MALLOC_CAP_SPIRAM | MALLOC_CAP_8BIT);
-    if (!s_flip_pixels || !s_digital_pixels) {
+    if (!s_digital_pixels) {
         ESP_LOGE("clock_views", "view buffer allocation failed");
         return false;
     }
-    s_roots[CLOCK_FACE_FLIP] = make_fullscreen(screen);
-    s_flip_canvas = make_scaled_canvas(s_roots[CLOCK_FACE_FLIP], s_flip_pixels, FLIP_W, FLIP_H, 0);
-
     s_roots[CLOCK_FACE_DIGITAL] = make_fullscreen(screen);
     s_digital_canvas = make_scaled_canvas(s_roots[CLOCK_FACE_DIGITAL], s_digital_pixels, DIGITAL_W, DIGITAL_H, 20);
     s_digital_date = make_text(s_roots[CLOCK_FACE_DIGITAL], "", &lv_font_montserrat_32, lv_color_hex(0x9A9A9A));
@@ -283,7 +266,7 @@ bool clock_views_create(lv_obj_t *screen)
     s_roots[CLOCK_FACE_DIVER] = s_diver.root;
 
     s_dots_box = make_plain(screen);
-    lv_obj_set_size(s_dots_box, 3 * 24 + 10, 10);
+    lv_obj_set_size(s_dots_box, (CLOCK_FACE_COUNT - 1) * 24 + 10, 10);
     lv_obj_align(s_dots_box, LV_ALIGN_BOTTOM_MID, 0, -14);
     for (int i = 0; i < CLOCK_FACE_COUNT; ++i) {
         s_dots[i] = make_plain(s_dots_box);
@@ -304,12 +287,6 @@ void clock_views_update(const struct tm *t, uint64_t frame_ms)
         s_dots_until_ms = 0;
     }
     switch (s_face) {
-    case CLOCK_FACE_FLIP:
-        if (flip_face_update(&s_flip, t->tm_hour * 60 + t->tm_min, frame_ms)) {
-            s_flip_frame_ms = frame_ms;
-            draw_flip();
-        }
-        break;
     case CLOCK_FACE_DIGITAL: {
         int32_t key = t->tm_yday * 1440 + t->tm_hour * 60 + t->tm_min;
         if (key != s_key) { s_key = key; draw_digital(t); }

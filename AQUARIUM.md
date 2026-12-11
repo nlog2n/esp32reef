@@ -1,6 +1,6 @@
 # Aquarium
 
-The aquarium is an application alongside the four clock views. Swipe from the first or last clock view to enter it. While it is open, drags adjust the camera instead of navigating between pages.
+The aquarium opens at startup and after every reboot. Swipe from the first or last clock view to enter it. While it is open, drags adjust the camera instead of navigating between pages.
 
 ## Navigation and interaction
 
@@ -11,7 +11,7 @@ The aquarium is an application alongside the four clock views. Swipe from the fi
 - Long press the aquarium to open Settings.
 - Choose **Settings → Clock → Open clock** or **Settings → Aquarium → Open aquarium** to switch applications. Both Open buttons are in the bottom-right corner of their settings page. **Back** on the main Settings page returns to the view you opened it from.
 
-The view angle is bounded and eases toward the selected position.
+The simulated camera can orbit about 45° left or right and tilt about 36° up or down. It eases toward the selected angle.
 
 The aquarium has a dedicated LVGL object. Its 40 ms animation timer pauses while hidden. The clock's face and timekeeping continue to exist underneath it.
 
@@ -77,7 +77,7 @@ The aquarium stores growth, pellet counts, species IDs, fish names, and the acti
 
 ## Aquarium JSON data
 
-The aquarium JSON files are compiled at build time by [generate_config.py](main/aquarium/generate_config.py).
+The aquarium JSON files are compiled at build time by [generate_config.py](tools/generate_config.py).
 
 | File | Purpose |
 | --- | --- |
@@ -129,6 +129,20 @@ Long press the aquarium or clock and open **Settings → Aquarium**:
 - Tap **Next** to review the full roster and remove fish if needed. **Confirm** saves the roster and returns to Aquarium settings. Existing fish retain their growth and feeding history.
 - Open **Tank profiles** and select a profile. The preview shows its plants, rocks, coral, and substrate with a glass frame, water surface, and light rays. The selected profile applies and saves immediately.
 - Choose **Make fish hungry** to reset today's feeding counts for every fish. Fish sizes and tank scenery stay the same.
+
+## Open issues
+
+### Unexpected return to the clock
+
+An earlier firmware build sometimes returned from the tank to the clock while idle. A reboot is suspected because the aquarium has no idle timeout and that build opened the clock at boot. The current firmware opens the aquarium on startup, so the display alone is insufficient to confirm whether the reset still happens.
+
+To diagnose, leave `idf.py -p <PORT> monitor --no-reset` running while the tank is open. Decode any panic using the ELF for the firmware actually flashed. Capture the lines before the boot banner and look for a brownout, watchdog report, or panic backtrace. The reset cause is still unconfirmed.
+
+### Flicker during feeding
+
+When several fish chase pellets, the LCD may show tearing as the firmware updates its single framebuffer in strips. Individual fish can also snap between facing directions during pursuit, and saving growth to NVS in the animation tick may cause a pause. These are candidate causes.
+
+Compare a USB screen recording with the physical panel during feeding. If the artifact is only visible on the panel, test double buffering with synchronized frame swaps. If the recording shows the same fish motion or stalls, inspect the facing logic and measure the time spent saving growth to NVS.
 
 ## Extension notes
 

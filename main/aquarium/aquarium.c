@@ -23,8 +23,10 @@
 #define SPECIES_ID_CAPACITY 40
 #define TANK_PROFILE_ID_CAPACITY 48
 #define TAU 6.2831853f
-#define MAX_ORBIT_YAW 0.47f
-#define MAX_ORBIT_PITCH 0.40f
+#define MAX_ORBIT_YAW 0.79f
+#define MAX_ORBIT_PITCH 0.63f
+#define ORBIT_YAW_PER_PIXEL 0.0048f
+#define ORBIT_PITCH_PER_PIXEL 0.0042f
 #define FOOD_DEPTH 0.50f
 #define STEM_DEPTH 0.78f
 #define RIBBON_DEPTH 0.56f
@@ -1290,8 +1292,8 @@ static void touch(lv_event_t *event)
             s_orbit_drag = true;
         }
         if (s_orbit_drag) {
-            s_camera_target_yaw = LV_CLAMP(-MAX_ORBIT_YAW, s_drag_yaw - dx * 0.0035f, MAX_ORBIT_YAW);
-            s_camera_target_pitch = LV_CLAMP(-MAX_ORBIT_PITCH, s_drag_pitch - dy * 0.003f, MAX_ORBIT_PITCH);
+            s_camera_target_yaw = LV_CLAMP(-MAX_ORBIT_YAW, s_drag_yaw - dx * ORBIT_YAW_PER_PIXEL, MAX_ORBIT_YAW);
+            s_camera_target_pitch = LV_CLAMP(-MAX_ORBIT_PITCH, s_drag_pitch - dy * ORBIT_PITCH_PER_PIXEL, MAX_ORBIT_PITCH);
         }
         return;
     }

@@ -5,7 +5,6 @@ idf_component_register(
         "capture/screen_capture.c"
         "clock/clock_prefs.c"
         "clock/clock_views.c"
-        "clock/flip_face.c"
         "net/wifi_profiles.c"
         "net/wifi_service.c"
         "settings/brightness.c"
@@ -14,7 +13,7 @@ idf_component_register(
     PRIV_REQUIRES esp_wifi esp_event esp_netif nvs_flash esp_timer esp_lcd esp_driver_jpeg esp_driver_usb_serial_jtag)
 
 idf_build_get_property(aquarium_python PYTHON)
-set(aquarium_generator "${CMAKE_CURRENT_SOURCE_DIR}/aquarium/generate_config.py")
+set(aquarium_generator "${CMAKE_CURRENT_LIST_DIR}/../tools/generate_config.py")
 set(aquarium_fish_json "${CMAKE_CURRENT_SOURCE_DIR}/../config/fish_catalog.json")
 set(aquarium_roster_json "${CMAKE_CURRENT_SOURCE_DIR}/../config/fish_roster.json")
 set(aquarium_shapes_json "${CMAKE_CURRENT_SOURCE_DIR}/../config/fish_shapes.json")

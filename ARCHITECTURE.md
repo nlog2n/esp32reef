@@ -10,7 +10,7 @@ This firmware is a plain ESP-IDF application for the ESP32-P4 HMI board. It uses
 2. Loads clock preferences.
 3. Starts the BSP display.
 4. Creates all clock views and the aquarium scene.
-5. Creates the Settings overlay and a 40 ms application timer.
+5. Creates the Settings overlay, opens the aquarium, and starts the 40 ms application timer.
 6. Initializes the saved/automatic brightness policy.
 7. Starts the Wi-Fi/SNTP owner task.
 
@@ -21,7 +21,7 @@ The application timer reads `time(NULL)`, converts it to the selected fixed time
 | Module | Responsibility |
 | --- | --- |
 | [main/main.c](main/main.c) | ESP startup, LVGL page navigation, status line, 40 ms clock tick |
-| [main/clock/](main/clock) | Clock preferences, four clock views, analog hands, digital bitmap rendering, flip animation |
+| [main/clock/](main/clock) | Clock preferences, three clock views, analog hands, and digital bitmap rendering |
 | [main/aquarium/](main/aquarium) | Aquarium scene, fish AI, feeding, growth, depth projection, NVS aquarium state |
 | [main/net/](main/net) | Wi-Fi credential storage, ESP-Hosted station owner, scan/connect/SNTP coordination |
 | [main/settings/](main/settings) | Display brightness, LVGL Settings UI, shared screen geometry and valid-time threshold |
@@ -29,12 +29,12 @@ The application timer reads `time(NULL)`, converts it to the selected fixed time
 
 ## Clock and navigation
 
-[clock_views.c](main/clock/clock_views.c) creates all four clock roots once and hides inactive views. The active view is selected and persisted in NVS.
+[clock_views.c](main/clock/clock_views.c) creates all three clock roots once and hides inactive views. The active view is selected and persisted in NVS.
 
-The clock uses the same scene-oriented principle as the aquarium, but not a single monolithic renderer. Continuously changing artwork uses canvas buffers or LVGL drawing primitives, while discrete controls and text remain regular LVGL widgets. Flip and Digital are pixel-rendered canvases; Classic and Diver are composed from persistent LVGL lines, circles, and labels. Settings and navigation indicators remain ordinary widgets.
+The clock uses the same scene-oriented principle as the aquarium, but not a single monolithic renderer. Continuously changing artwork uses canvas buffers or LVGL drawing primitives, while discrete controls and text remain regular LVGL widgets. Digital uses a pixel-rendered canvas. Classic and Diver use persistent LVGL lines, circles, and labels. Settings and navigation indicators remain ordinary widgets.
 
 ```text
-Flip -> Digital -> Classic -> Diver -> Aquarium -> Flip
+Digital -> Classic -> Diver -> Aquarium -> Digital
 ```
 
 Navigation belongs to [main/main.c](main/main.c):
@@ -48,7 +48,6 @@ The aquarium timer is paused while hidden. All clock rendering calls from the ma
 
 ### Clock view rendering
 
-- Flip uses 448×224 RGB565 PSRAM pixels and [flip_face.c](main/clock/flip_face.c) for digit glyphs and 600 ms card transitions.
 - Digital uses a 360×152 RGB565 buffer and direct digit-mask drawing.
 - Classic and Diver use LVGL lines and circles for hands, ticks, numbers, and a Diver date window.
 
@@ -69,7 +68,7 @@ Aquarium behavior is described in [AQUARIUM.md](AQUARIUM.md).
 
 ## Data generation
 
-The CMake component runs [generate_config.py](main/aquarium/generate_config.py) whenever aquarium JSON or generator inputs change. Catalog entries default to the generic shape when no dedicated `shape` is specified; the generated C file is compiled as part of the main component.
+The CMake component runs [generate_config.py](tools/generate_config.py) whenever aquarium JSON or generator inputs change. Catalog entries default to the generic shape when no dedicated `shape` is specified; the generated C file is compiled as part of the main component.
 
 Inputs:
 

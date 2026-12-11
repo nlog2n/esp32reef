@@ -1,10 +1,10 @@
-# esp32clock
+# ESP32 Reef
 
 English | [简体中文](README_CN.md)
 
 An ESP-IDF clock and aquarium for the Espressif ESP32-P4-Function-EV-Board with the 7-inch 1024×600 HMI sub-board.
 
-- Four LVGL clock views—Flip, Digital, Classic, and Diver—plus an animated [Aquarium](AQUARIUM.md).
+- Three LVGL clock views (Digital, Classic, and Diver) plus an animated [Aquarium](AQUARIUM.md).
 - Wi-Fi 6 through the onboard ESP32-C6, ESP-Hosted, and SNTP.
 - Touch Settings with Aquarium, Clock, Wi-Fi, Time zone, and Brightness. Aquarium settings include a searchable fish catalog, a named roster of 1–12 fish (four by default), and tank previews with the selected profile’s scenery.
 - Long-press to open Settings. Open either app from the bottom-right button on its settings page. In the aquarium, drag to change the view and watch free-roaming fish turn at a side wall or swim out and re-enter from the opposite side.
@@ -96,7 +96,7 @@ CONFIG_ESP32P4_SELECTS_REV_LESS_V3=y
 
 in `sdkconfig.defaults`.
 
-Wi-Fi can be configured at build time under **ESP32 clock** or interactively by long-pressing a clock/aquarium and opening **Wi-Fi**.
+Wi-Fi can be configured at build time under **ESP32 Reef** or interactively by long-pressing a clock/aquarium and opening **Wi-Fi**.
 
 ## Record the device screen
 
@@ -115,15 +115,16 @@ For the next quality test, try `--fps 15` at 512×300 and compare a higher firmw
 ```text
 main/
   main.c                 application startup and page navigation
-  clock/                 clock preferences, views, and flip-face renderer
+  clock/                 clock preferences and face renderers
   aquarium/              aquarium simulation and renderer
   net/                   Wi-Fi profiles and ESP-Hosted service
   settings/              brightness, Settings UI, and shared screen/time constants
 config/                  aquarium JSON source data
+tools/                   aquarium data generator and USB screen recorder
 build/                   generated ESP-IDF build output
 ```
 
-The aquarium JSON files are compiled by [main/aquarium/generate_config.py](main/aquarium/generate_config.py). Rebuild after editing a catalog or tank profile.
+The aquarium JSON files are compiled by [tools/generate_config.py](tools/generate_config.py). Rebuild after editing a catalog or tank profile.
 
 ## Known limitations
 

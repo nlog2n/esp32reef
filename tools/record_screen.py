@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Record ESP32Clock's USB screen feed to a Motion JPEG AVI file."""
+"""Record ESP32 Reef's USB screen feed to a Motion JPEG AVI file."""
 
 import argparse
 from pathlib import Path

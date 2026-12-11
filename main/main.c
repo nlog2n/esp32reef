@@ -23,7 +23,7 @@
 #define NIGHT_START_HOUR 22
 #define NIGHT_END_HOUR 7
 
-static const char *TAG = "esp32clock";
+static const char *TAG = "esp32reef";
 static lv_obj_t *s_status;
 
 
@@ -120,6 +120,7 @@ void app_main(void)
     lv_obj_add_event_cb(screen, screen_gesture, LV_EVENT_GESTURE, NULL);
     aquarium_create(screen);
     settings_ui_create(screen);
+    aquarium_show(true);
     lv_timer_create(tick, FRAME_INTERVAL_MS, NULL);
     esp_err_t capture_error = screen_capture_init(display, bsp_display_get_input_dev());
     if (capture_error != ESP_OK)

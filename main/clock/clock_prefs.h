@@ -2,7 +2,7 @@
 #include <stdbool.h>
 #include <stdint.h>
 
-typedef enum { CLOCK_FACE_FLIP, CLOCK_FACE_DIGITAL, CLOCK_FACE_CLASSIC, CLOCK_FACE_DIVER, CLOCK_FACE_COUNT } clock_face_t;
+typedef enum { CLOCK_FACE_DIGITAL, CLOCK_FACE_CLASSIC, CLOCK_FACE_DIVER, CLOCK_FACE_COUNT } clock_face_t;
 
 typedef struct { const char *name; int offset_minutes; } clock_prefs_zone_t;
 

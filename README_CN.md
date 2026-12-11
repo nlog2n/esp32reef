@@ -1,10 +1,10 @@
-# esp32clock
+# ESP32 Reef
 
 [English](README.md) | 简体中文
 
 适用于 **乐鑫 ESP32-P4-Function-EV-Board**(配 7 英寸 1024×600 HMI 子板)的时钟。
 
-- 左右滑动可在 Flip、Digital、Classic、Diver 和[水族箱](AQUARIUM.md)之间切换，系统会记住上次使用的表盘。长按进入设置；在水族箱内任意方向拖动可调整视角，在设置中可选择时钟或水族箱应用。
+- 左右滑动可在 Digital、Classic、Diver 和[水族箱](AQUARIUM.md)之间切换，系统会记住上次使用的表盘。长按进入设置；在水族箱内任意方向拖动可调整视角，在设置中可选择时钟或水族箱应用。
 - 通过板载 ESP32-C6(ESP-Hosted)使用 Wi-Fi 6,SNTP 校时。
 - 长按时钟或水族箱进入设置，可打开 Aquarium、Clock、Wi-Fi、Time zone 和 Brightness。水族箱支持按名称或学名搜索鱼种、预览并为鱼命名，确认后保存 1–12 条鱼（默认 4 条）。
 
@@ -97,7 +97,7 @@ ESP32-P4-HMI-SubBoard(LCD 转接板)上的 `RST_LCD` 和 `PWM` 信号引到排�
 
 用 LVGL 实现(`settings/settings_ui.c`):
 
-- **长按**时钟或水族箱进入设置。Clock 页可选择四种表盘，Clock 和 Aquarium 页右下角各有打开应用的按钮。
+- **长按**时钟或水族箱进入设置。Clock 页可选择三种表盘，Clock 和 Aquarium 页右下角各有打开应用的按钮。
 - **鱼种目录（Fish catalog）**：左侧搜索并选择鱼种，右侧查看预览、输入名字并添加。点 **Next** 查看或移除已选鱼，点 **Confirm** 保存名单。保留的鱼继续使用原有生长和喂食记录。
 - **鱼缸配置（Tank profiles）**：预览所选配置的水草、岩石、珊瑚和底砂，以及玻璃边框、水面和光线。选择后立即应用并保存。
 - **Make fish hungry** 清零当天的喂食计数，鱼的体型保持原样。巡游鱼可在侧壁转弯，也可游出画面后从另一侧沿原方向进入。
@@ -119,7 +119,7 @@ ESP32-P4-HMI-SubBoard(LCD 转接板)上的 `RST_LCD` 和 `PWM` 信号引到排�
 ```sh
 source ~/.espressif/tools/activate_idf_v6.1.1.sh   # 按你的安装路径
 idf.py set-target esp32p4
-idf.py menuconfig          # 可选: esp32 clock -> initial Wi-Fi SSID/password
+idf.py menuconfig          # 可选: ESP32 Reef → Wi-Fi SSID / Wi-Fi password
 idf.py -p <PORT> flash monitor
 ```
 
